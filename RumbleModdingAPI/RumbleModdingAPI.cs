@@ -18,7 +18,7 @@ namespace RumbleModdingAPI
 {
     public static class ModBuildInfo
     {
-        public const string Version = "5.4.4";
+        public const string Version = "5.5.1";
     }
 
     public class ModInfo

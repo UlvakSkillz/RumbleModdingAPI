@@ -41,364 +41,374 @@ namespace RumbleModdingAPI.RMAPI
                     {
                         public static GameObject GetGameObject() { return PreInitializable.GetGameObject().transform.GetChild(1).gameObject; }
 
-                        public class PoolWrappedWallRUMBLEMoveSystemStructure
+                        public class PoolVFXDustModifierHopRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(0).gameObject; }
                         }
 
-                        public class PoolPrisonedPillarRUMBLEMoveSystemStructure
+                        public class PoolTutorialPuzzleCompleteVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(1).gameObject; }
                         }
 
-                        public class PoolDockedDiskRUMBLEMoveSystemStructure
+                        public class PoolWrappedWallRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(2).gameObject; }
                         }
 
-                        public class PoolCageCubeRUMBLEMoveSystemStructure
+                        public class PoolPrisonedPillarRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(3).gameObject; }
                         }
 
-                        public class PoolFruitFatRUMBLEEnvironmentFruit
+                        public class PoolDockedDiskRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(4).gameObject; }
                         }
 
-                        public class PoolFruitLongRUMBLEEnvironmentFruit
+                        public class PoolCageCubeRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(5).gameObject; }
                         }
 
-                        public class PoolFruitRUMBLEEnvironmentFruit
+                        public class PoolFruitFatRUMBLEEnvironmentFruit
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(6).gameObject; }
                         }
 
-                        public class PoolBoulderballScoredVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolFruitLongRUMBLEEnvironmentFruit
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(7).gameObject; }
                         }
 
-                        public class PoolMinigameConfettiVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolFruitRUMBLEEnvironmentFruit
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(8).gameObject; }
                         }
 
-                        public class PoolMatchpedestalRUMBLEPoolsPooledMonoBehaviour
+                        public class PoolBoulderballScoredVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(9).gameObject; }
                         }
 
-                        public class PoolInfoSlabRUMBLEPoolsPooledMonoBehaviour
+                        public class PoolMinigameConfettiVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(10).gameObject; }
                         }
 
-                        public class PoolMatchSlabRUMBLEPoolsPooledMonoBehaviour
+                        public class PoolMatchpedestalRUMBLEPoolsPooledMonoBehaviour
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(11).gameObject; }
                         }
 
-                        public class PoolGearCoinVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolInfoSlabRUMBLEPoolsPooledMonoBehaviour
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(12).gameObject; }
                         }
 
-                        public class PoolStructureTargetRUMBLEMoveSystemStructureTarget
+                        public class PoolMatchSlabRUMBLEPoolsPooledMonoBehaviour
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(13).gameObject; }
                         }
 
-                        public class PoolVFXDustStructureTargetRespawnRUMBLEPoolsPooledVisualEffect
+                        public class PoolGearCoinVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(14).gameObject; }
                         }
 
-                        public class PoolPooledAudioSourceManualRUMBLEPoolsPooledAudioSource
+                        public class PoolStructureTargetRUMBLEMoveSystemStructureTarget
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(15).gameObject; }
                         }
 
-                        public class PoolChargestoneVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolVFXDustStructureTargetRespawnRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(16).gameObject; }
                         }
 
-                        public class PoolRockCamDespawnVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolPooledAudioSourceManualRUMBLEPoolsPooledAudioSource
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(17).gameObject; }
                         }
 
-                        public class PoolRockCamSpawnVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolChargestoneVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(18).gameObject; }
                         }
 
-                        public class PoolOnPlayerVisualsChangedVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolRockCamDespawnVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(19).gameObject; }
                         }
 
-                        public class PoolFistbumpCoinRUMBLEPoolsPooledVisualEffect
+                        public class PoolRockCamSpawnVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(20).gameObject; }
                         }
 
-                        public class PoolVigorstoneBurstVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolOnPlayerVisualsChangedVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(21).gameObject; }
                         }
 
-                        public class PoolBoulderBallRUMBLEMoveSystemStructure
+                        public class PoolFistbumpCoinRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(22).gameObject; }
                         }
 
-                        public class PoolGuardstoneTutorialGuardStoneTutorial
+                        public class PoolVigorstoneBurstVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(23).gameObject; }
                         }
 
-                        public class PoolVolatileStoneRUMBLECombatShiftStonesVolatileStone
+                        public class PoolBoulderBallRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(24).gameObject; }
                         }
 
-                        public class PoolChargeStoneRUMBLECombatShiftStonesChargeStone
+                        public class PoolGuardstoneTutorialGuardStoneTutorial
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(25).gameObject; }
                         }
 
-                        public class PoolSurgeStoneRUMBLECombatShiftStonesCounterStone
+                        public class PoolVolatileStoneRUMBLECombatShiftStonesVolatileStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(26).gameObject; }
                         }
 
-                        public class PoolFlowStoneRUMBLECombatShiftStonesFlowStone
+                        public class PoolChargeStoneRUMBLECombatShiftStonesChargeStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(27).gameObject; }
                         }
 
-                        public class PoolGuardStoneRUMBLECombatShiftStonesGuardStone
+                        public class PoolSurgeStoneRUMBLECombatShiftStonesCounterStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(28).gameObject; }
                         }
 
-                        public class PoolStubbornStoneRUMBLECombatShiftStonesStubbornStone
+                        public class PoolFlowStoneRUMBLECombatShiftStonesFlowStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(29).gameObject; }
                         }
 
-                        public class PoolAdamantStoneRUMBLECombatShiftStonesUnyieldingStone
+                        public class PoolGuardStoneRUMBLECombatShiftStonesGuardStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(30).gameObject; }
                         }
 
-                        public class PoolVigorStoneRUMBLECombatShiftStonesVigorStone
+                        public class PoolStubbornStoneRUMBLECombatShiftStonesStubbornStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(31).gameObject; }
                         }
 
-                        public class PoolSurgestoneVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolAdamantStoneRUMBLECombatShiftStonesUnyieldingStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(32).gameObject; }
                         }
 
-                        public class PoolGuardstoneVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolVigorStoneRUMBLECombatShiftStonesVigorStone
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(33).gameObject; }
                         }
 
-                        public class PoolStubbornstoneVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolSurgestoneVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(34).gameObject; }
                         }
 
-                        public class PoolAdamantstoneVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolGuardstoneVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(35).gameObject; }
                         }
 
-                        public class PoolVigorstoneVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolStubbornstoneVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(36).gameObject; }
                         }
 
-                        public class PoolSmallRockRUMBLEMoveSystemStructure
+                        public class PoolAdamantstoneVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(37).gameObject; }
                         }
 
-                        public class PoolLargeRockRUMBLEMoveSystemStructure
+                        public class PoolVigorstoneVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(38).gameObject; }
                         }
 
-                        public class PoolFlickVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolSmallRockRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(39).gameObject; }
                         }
 
-                        public class PoolPlayerBoxInteractionVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolLargeRockRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(40).gameObject; }
                         }
 
-                        public class PoolExplodeActivationVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolFlickVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(41).gameObject; }
                         }
 
-                        public class PoolExplodeFinaleVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolPlayerBoxInteractionVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(42).gameObject; }
                         }
 
-                        public class PoolExplodeStatusVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolExplodeActivationVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(43).gameObject; }
                         }
 
-                        public class PoolVFXDustModifierDashRUMBLEPoolsPooledVisualEffect
+                        public class PoolExplodeFinaleVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(44).gameObject; }
                         }
 
-                        public class PoolVFXDustPlayerKnockbackRUMBLEPoolsPooledVisualEffect
+                        public class PoolExplodeStatusVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(45).gameObject; }
                         }
 
-                        public class PoolHitmarkerRUMBLEPlayersSubsystemsPlayerHitmarker
+                        public class PoolVFXDustModifierDashRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(46).gameObject; }
                         }
 
-                        public class PoolVFXDustModifierGroundRUMBLEPoolsPooledVisualEffect
+                        public class PoolVFXDustPlayerKnockbackRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(47).gameObject; }
                         }
 
-                        public class PoolStructureCollisionVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolHitmarkerRUMBLEPlayersSubsystemsPlayerHitmarker
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(48).gameObject; }
                         }
 
-                        public class PoolVFXDustModifierFreeRUMBLEPoolsPooledVisualEffect
+                        public class PoolVFXDustModifierGroundRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(49).gameObject; }
                         }
 
-                        public class PoolVFXDustModifierJumpRUMBLEPoolsPooledVisualEffect
+                        public class PoolStructureCollisionVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(50).gameObject; }
                         }
 
-                        public class PoolPosePerformedVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolVFXDustModifierFreeRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(51).gameObject; }
                         }
 
-                        public class PoolMovePerformedVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolVFXDustModifierJumpRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(52).gameObject; }
                         }
 
-                        public class PoolRicochetVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolPosePerformedVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(53).gameObject; }
                         }
 
-                        public class PoolParryVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolMovePerformedVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(54).gameObject; }
                         }
 
-                        public class PoolHoldVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolRicochetVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(55).gameObject; }
                         }
 
-                        public class PoolUppercutVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolParryVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(56).gameObject; }
                         }
 
-                        public class PoolStraightVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolHoldVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(57).gameObject; }
                         }
 
-                        public class PoolKickVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolUppercutVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(58).gameObject; }
                         }
 
-                        public class PoolStompVFXRUMBLEPoolsPooledVisualEffect
+                        public class PoolStraightVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(59).gameObject; }
                         }
 
-                        public class PoolVFXDustPlayerFootstepRUMBLEPoolsPooledVisualEffect
+                        public class PoolKickVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(60).gameObject; }
                         }
 
-                        public class PoolPillarRUMBLEMoveSystemStructure
+                        public class PoolStompVFXRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(61).gameObject; }
                         }
 
-                        public class PoolDiscRUMBLEMoveSystemStructure
+                        public class PoolVFXDustPlayerFootstepRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(62).gameObject; }
                         }
 
-                        public class PoolVFXDustStructureSpawnRUMBLEPoolsPooledVisualEffect
+                        public class PoolPillarRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(63).gameObject; }
                         }
 
-                        public class PoolVFXDustStructureBreakRUMBLEPoolsPooledVisualEffect
+                        public class PoolDiscRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(64).gameObject; }
                         }
 
-                        public class PoolVFXDustStructureImpactRUMBLEPoolsPooledVisualEffect
+                        public class PoolVFXDustStructureSpawnRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(65).gameObject; }
                         }
 
-                        public class PoolJointControlRUMBLEPhysicsJointControl
+                        public class PoolVFXDustStructureBreakRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(66).gameObject; }
                         }
 
-                        public class PoolWallRUMBLEMoveSystemStructure
+                        public class PoolVFXDustStructureImpactRUMBLEPoolsPooledVisualEffect
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(67).gameObject; }
                         }
 
-                        public class PoolRockCubeRUMBLEMoveSystemStructure
+                        public class PoolJointControlRUMBLEPhysicsJointControl
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(68).gameObject; }
                         }
 
-                        public class PoolBallRUMBLEMoveSystemStructure
+                        public class PoolWallRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(69).gameObject; }
                         }
 
-                        public class PoolPooledAudioSourceRUMBLEPoolsPooledAudioSource
+                        public class PoolRockCubeRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(70).gameObject; }
                         }
 
-                        public class PoolVFXDustStructureFrictionRUMBLEPoolsPooledVisualEffect
+                        public class PoolBallRUMBLEMoveSystemStructure
                         {
                             public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(71).gameObject; }
+                        }
+
+                        public class PoolPooledAudioSourceRUMBLEPoolsPooledAudioSource
+                        {
+                            public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(72).gameObject; }
+                        }
+
+                        public class PoolVFXDustStructureFrictionRUMBLEPoolsPooledVisualEffect
+                        {
+                            public static GameObject GetGameObject() { return PoolManager.GetGameObject().transform.GetChild(73).gameObject; }
                         }
                     }
 
@@ -507,9 +517,14 @@ namespace RumbleModdingAPI.RMAPI
                 {
                     public static GameObject GetGameObject() { return GameInstance.GetGameObject().transform.GetChild(3).gameObject; }
 
-                    public class RecordingUI
+                    public class LegacyCameraTexture
                     {
                         public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(0).gameObject; }
+                    }
+
+                    public class RecordingUI
+                    {
+                        public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(1).gameObject; }
 
                         public class Panel
                         {
@@ -779,7 +794,7 @@ namespace RumbleModdingAPI.RMAPI
 
                     public class EventSystem
                     {
-                        public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(1).gameObject; }
+                        public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(2).gameObject; }
                     }
                 }
 
@@ -814,6 +829,7 @@ namespace RumbleModdingAPI.RMAPI
 
             }
         }
+
 
 
         /// <summary>
@@ -1056,69 +1072,84 @@ namespace RumbleModdingAPI.RMAPI
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(19).gameObject; }
                     }
 
-                    public class GYMPatch020x02y01z01
+                    public class GYMPatch020x02y01z00
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(20).gameObject; }
                     }
 
-                    public class GYMPatch021x02y01z02
+                    public class GYMPatch021x02y01z01
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(21).gameObject; }
                     }
 
-                    public class GYMPatch022x02y02z00
+                    public class GYMPatch022x02y01z02
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(22).gameObject; }
                     }
 
-                    public class GYMPatch023x02y02z01
+                    public class GYMPatch023x02y02z00
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(23).gameObject; }
                     }
 
-                    public class GYMPatch024x02y02z02
+                    public class GYMPatch024x02y02z01
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(24).gameObject; }
                     }
 
-                    public class GYMPatch025x03y00z02
+                    public class GYMPatch025x02y02z02
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(25).gameObject; }
                     }
 
-                    public class GYMPatch026x03y01z01
+                    public class GYMPatch026x03y00z02
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(26).gameObject; }
                     }
 
-                    public class GYMPatch027x03y01z02
+                    public class GYMPatch027x03y01z01
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(27).gameObject; }
                     }
 
-                    public class GYMPatch028x03y02z01
+                    public class GYMPatch028x03y01z02
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(28).gameObject; }
                     }
 
-                    public class GYMPatch029x03y02z02
+                    public class GYMPatch029x03y02z00
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(29).gameObject; }
                     }
 
-                    public class GYMPatch030x04y01z02
+                    public class GYMPatch030x03y02z01
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(30).gameObject; }
                     }
 
-                    public class GYMPatch031x04y02z01
+                    public class GYMPatch031x03y02z02
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(31).gameObject; }
                     }
 
-                    public class GYMPatch032x04y02z02
+                    public class GYMPatch032x04y00z02
                     {
                         public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(32).gameObject; }
+                    }
+
+                    public class GYMPatch033x04y01z02
+                    {
+                        public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(33).gameObject; }
+                    }
+
+                    public class GYMPatch034x04y02z01
+                    {
+                        public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(34).gameObject; }
+                    }
+
+                    public class GYMPatch035x04y02z02
+                    {
+                        public static GameObject GetGameObject() { return GYM.GetGameObject().transform.GetChild(35).gameObject; }
                     }
                 }
 
@@ -1150,6 +1181,11 @@ namespace RumbleModdingAPI.RMAPI
                 public class GYMVista
                 {
                     public static GameObject GetGameObject() { return SCENE.GetGameObject().transform.GetChild(4).gameObject; }
+
+                    public class GYMVistaCollision
+                    {
+                        public static GameObject GetGameObject() { return GYMVista.GetGameObject().transform.GetChild(0).gameObject; }
+                    }
                 }
 
                 public class StationRootOclusionPortal
@@ -11200,9 +11236,169 @@ namespace RumbleModdingAPI.RMAPI
                             }
                         }
 
-                        public class SmallRockSpawnerInstant5
+                        public class SmallRockSpawnerInstant7
                         {
                             public static GameObject GetGameObject() { return SmallRockSpawns.GetGameObject().transform.GetChild(5).gameObject; }
+
+                            public class SceneProcessorColliderShouldnotbesaved
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(6).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(7).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(8).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(9).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(10).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(11).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(12).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(13).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(14).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(15).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(16).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(17).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(18).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(19).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(20).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(21).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(22).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(23).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(24).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(25).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(26).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(27).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(28).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(29).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________________
+                            {
+                                public static GameObject GetGameObject() { return SmallRockSpawnerInstant7.GetGameObject().transform.GetChild(30).gameObject; }
+                            }
+                        }
+
+                        public class SmallRockSpawnerInstant5
+                        {
+                            public static GameObject GetGameObject() { return SmallRockSpawns.GetGameObject().transform.GetChild(6).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -11362,7 +11558,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class SmallRockSpawnerInstant6
                         {
-                            public static GameObject GetGameObject() { return SmallRockSpawns.GetGameObject().transform.GetChild(6).gameObject; }
+                            public static GameObject GetGameObject() { return SmallRockSpawns.GetGameObject().transform.GetChild(7).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -12165,9 +12361,329 @@ namespace RumbleModdingAPI.RMAPI
                             }
                         }
 
-                        public class LargeRockSpawnerInstant___
+                        public class LargeRockSpawnerInstant5
                         {
                             public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(4).gameObject; }
+
+                            public class SceneProcessorColliderShouldnotbesaved
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(6).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(7).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(8).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(9).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(10).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(11).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(12).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(13).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(14).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(15).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(16).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(17).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(18).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(19).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(20).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(21).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(22).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(23).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(24).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(25).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(26).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(27).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(28).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(29).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant5.GetGameObject().transform.GetChild(30).gameObject; }
+                            }
+                        }
+
+                        public class LargeRockSpawnerInstant6
+                        {
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(5).gameObject; }
+
+                            public class SceneProcessorColliderShouldnotbesaved
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(6).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(7).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(8).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(9).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(10).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(11).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(12).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(13).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(14).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(15).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(16).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(17).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(18).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(19).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(20).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(21).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(22).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(23).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(24).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(25).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(26).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(27).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(28).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(29).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________________
+                            {
+                                public static GameObject GetGameObject() { return LargeRockSpawnerInstant6.GetGameObject().transform.GetChild(30).gameObject; }
+                            }
+                        }
+
+                        public class LargeRockSpawnerInstant___
+                        {
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(6).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -12327,7 +12843,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class LargeRockSpawnerInstant____
                         {
-                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(5).gameObject; }
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(7).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -12487,7 +13003,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class LargeRockSpawnerInstant2
                         {
-                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(6).gameObject; }
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(8).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -12647,7 +13163,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class LargeRockSpawnerInstant4
                         {
-                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(7).gameObject; }
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(9).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -12807,7 +13323,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class LargeRockSpawnerInstant3
                         {
-                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(8).gameObject; }
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(10).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -12967,7 +13483,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class LargeRockSpawnerInstant_____
                         {
-                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(9).gameObject; }
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(11).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -13127,7 +13643,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class LargeRockSpawnerInstant______
                         {
-                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(10).gameObject; }
+                            public static GameObject GetGameObject() { return LargeRockSpawns.GetGameObject().transform.GetChild(12).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -14890,9 +15406,169 @@ namespace RumbleModdingAPI.RMAPI
                             }
                         }
 
-                        public class TargetSpawnerStatic__________
+                        public class TargetSpawnerStatic1
                         {
                             public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(10).gameObject; }
+
+                            public class SceneProcessorColliderShouldnotbesaved
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(6).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(7).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(8).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(9).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(10).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(11).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(12).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(13).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(14).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(15).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(16).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(17).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(18).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(19).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(20).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(21).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(22).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(23).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(24).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(25).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(26).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(27).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(28).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(29).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________________
+                            {
+                                public static GameObject GetGameObject() { return TargetSpawnerStatic1.GetGameObject().transform.GetChild(30).gameObject; }
+                            }
+                        }
+
+                        public class TargetSpawnerStatic__________
+                        {
+                            public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(11).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -15052,7 +15728,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class TargetSpawnerMovingA
                         {
-                            public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(11).gameObject; }
+                            public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(12).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -15212,7 +15888,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class TargetSpawnerMovingB
                         {
-                            public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(12).gameObject; }
+                            public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(13).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -15372,7 +16048,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class TargetSpawnerMovingC
                         {
-                            public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(13).gameObject; }
+                            public static GameObject GetGameObject() { return StructureTargetSpawns.GetGameObject().transform.GetChild(14).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -15695,9 +16371,169 @@ namespace RumbleModdingAPI.RMAPI
                             }
                         }
 
-                        public class CageCubeSpawnerInstant
+                        public class WrappedWallSpawnerInstant3
                         {
                             public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class SceneProcessorColliderShouldnotbesaved
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(6).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(7).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(8).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(9).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(10).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(11).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(12).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(13).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(14).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(15).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(16).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(17).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(18).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(19).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(20).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(21).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(22).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(23).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(24).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(25).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(26).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(27).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(28).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(29).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________________
+                            {
+                                public static GameObject GetGameObject() { return WrappedWallSpawnerInstant3.GetGameObject().transform.GetChild(30).gameObject; }
+                            }
+                        }
+
+                        public class CageCubeSpawnerInstant
+                        {
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(2).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -15857,7 +16693,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class CageCubeSpawnerInstant3
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(2).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(3).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -16015,9 +16851,169 @@ namespace RumbleModdingAPI.RMAPI
                             }
                         }
 
+                        public class CageCubeSpawnerInstant4
+                        {
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(4).gameObject; }
+
+                            public class SceneProcessorColliderShouldnotbesaved
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(6).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(7).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(8).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(9).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(10).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(11).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(12).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(13).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(14).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(15).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(16).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(17).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(18).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(19).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(20).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(21).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(22).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_______________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(23).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved________________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(24).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_________________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(25).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved__________________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(26).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved___________________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(27).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved____________________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(28).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved_____________________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(29).gameObject; }
+                            }
+
+                            public class SceneProcessorColliderShouldnotbesaved______________________________
+                            {
+                                public static GameObject GetGameObject() { return CageCubeSpawnerInstant4.GetGameObject().transform.GetChild(30).gameObject; }
+                            }
+                        }
+
                         public class WrappedWallSpawnerInstant
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(3).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(5).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -16177,7 +17173,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class WrappedWallSpawnerInstant2
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(4).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(6).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -16337,7 +17333,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class BoulderBallSpawnerInstant
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(5).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(7).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -16497,7 +17493,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class PrisonedPillarSpawnerInstant
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(6).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(8).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -16657,7 +17653,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class PrisonedPillarSpawnerInstant2
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(7).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(9).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -16817,7 +17813,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class PrisonedPillarSpawnerInstant1
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(8).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(10).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -16977,7 +17973,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class DockedDiskSpawnerInstant
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(9).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(11).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -17137,7 +18133,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class DockedDiskSpawnerInstant1
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(10).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(12).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -17297,7 +18293,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class DockedDiskSpawnerInstant2
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(11).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(13).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -17457,7 +18453,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class CageCubeSpawnerInstant1
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(12).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(14).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -17617,7 +18613,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class CageCubeSpawnerInstant2
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(13).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(15).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -17777,7 +18773,7 @@ namespace RumbleModdingAPI.RMAPI
 
                         public class BoulderBallSpawnerInstant1
                         {
-                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(14).gameObject; }
+                            public static GameObject GetGameObject() { return Indistruicteblestructures.GetGameObject().transform.GetChild(16).gameObject; }
 
                             public class SceneProcessorColliderShouldnotbesaved
                             {
@@ -18834,9 +19830,129 @@ namespace RumbleModdingAPI.RMAPI
                                 }
                             }
 
-                            public class SnapRotationDeadzoneSetting
+                            public class DisableClosedFistsSetting
                             {
                                 public static GameObject GetGameObject() { return Input.GetGameObject().transform.GetChild(6).gameObject; }
+
+                                public class Text
+                                {
+                                    public static GameObject GetGameObject() { return DisableClosedFistsSetting.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class SettingTitle
+                                    {
+                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Option1Text
+                                    {
+                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Option2Text
+                                    {
+                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+                                }
+
+                                public class Mesh
+                                {
+                                    public static GameObject GetGameObject() { return DisableClosedFistsSetting.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Slider
+                                {
+                                    public static GameObject GetGameObject() { return DisableClosedFistsSetting.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                    public class One23
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Step
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Interactionslider
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Interactionslidercap
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(3).gameObject; }
+                                    }
+
+                                    public class Interactionslidersegment
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(4).gameObject; }
+                                    }
+
+                                    public class ONOFF
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(5).gameObject; }
+                                    }
+
+                                    public class StartPoint
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(6).gameObject; }
+                                    }
+
+                                    public class EndPoint
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(7).gameObject; }
+                                    }
+
+                                    public class Sliderhandle
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(8).gameObject; }
+
+                                        public class HandleRotationParent
+                                        {
+                                            public static GameObject GetGameObject() { return Sliderhandle.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class HandleParent
+                                            {
+                                                public static GameObject GetGameObject() { return HandleRotationParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class RightHandle
+                                                {
+                                                    public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(0).gameObject; }
+                                                }
+
+                                                public class LeftHandle
+                                                {
+                                                    public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(1).gameObject; }
+                                                }
+
+                                                public class AttentionPoint
+                                                {
+                                                    public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(2).gameObject; }
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    public class Interactionslidersegment1
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(9).gameObject; }
+                                    }
+
+                                    public class Step1
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(10).gameObject; }
+                                    }
+
+                                    public class Interactionslidersegment3
+                                    {
+                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(11).gameObject; }
+                                    }
+                                }
+                            }
+
+                            public class SnapRotationDeadzoneSetting
+                            {
+                                public static GameObject GetGameObject() { return Input.GetGameObject().transform.GetChild(7).gameObject; }
 
                                 public class Text
                                 {
@@ -21064,124 +22180,9 @@ namespace RumbleModdingAPI.RMAPI
                                 }
                             }
 
-                            public class DisableClosedFistsSetting
-                            {
-                                public static GameObject GetGameObject() { return Social.GetGameObject().transform.GetChild(1).gameObject; }
-
-                                public class Text
-                                {
-                                    public static GameObject GetGameObject() { return DisableClosedFistsSetting.GetGameObject().transform.GetChild(0).gameObject; }
-
-                                    public class SettingTitle
-                                    {
-                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Option1Text
-                                    {
-                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-
-                                    public class Option2Text
-                                    {
-                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(2).gameObject; }
-                                    }
-                                }
-
-                                public class Mesh
-                                {
-                                    public static GameObject GetGameObject() { return DisableClosedFistsSetting.GetGameObject().transform.GetChild(1).gameObject; }
-                                }
-
-                                public class Slider
-                                {
-                                    public static GameObject GetGameObject() { return DisableClosedFistsSetting.GetGameObject().transform.GetChild(2).gameObject; }
-
-                                    public class One23
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Step
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-
-                                    public class Interactionslider
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(2).gameObject; }
-                                    }
-
-                                    public class Interactionslidercap
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(3).gameObject; }
-                                    }
-
-                                    public class Interactionslidersegment
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(4).gameObject; }
-                                    }
-
-                                    public class ONOFF
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(5).gameObject; }
-                                    }
-
-                                    public class StartPoint
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(6).gameObject; }
-                                    }
-
-                                    public class EndPoint
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(7).gameObject; }
-                                    }
-
-                                    public class Sliderhandle
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(8).gameObject; }
-
-                                        public class HandleParent
-                                        {
-                                            public static GameObject GetGameObject() { return Sliderhandle.GetGameObject().transform.GetChild(0).gameObject; }
-
-                                            public class RightHandle
-                                            {
-                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(0).gameObject; }
-                                            }
-
-                                            public class LeftHandle
-                                            {
-                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(1).gameObject; }
-                                            }
-
-                                            public class AttentionPoint
-                                            {
-                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(2).gameObject; }
-                                            }
-                                        }
-                                    }
-
-                                    public class Interactionslidersegment1
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(9).gameObject; }
-                                    }
-
-                                    public class Step1
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(10).gameObject; }
-                                    }
-
-                                    public class Interactionslidersegment3
-                                    {
-                                        public static GameObject GetGameObject() { return Slider.GetGameObject().transform.GetChild(11).gameObject; }
-                                    }
-                                }
-                            }
-
                             public class AutoAcceptParkInviteSetting
                             {
-                                public static GameObject GetGameObject() { return Social.GetGameObject().transform.GetChild(2).gameObject; }
+                                public static GameObject GetGameObject() { return Social.GetGameObject().transform.GetChild(1).gameObject; }
 
                                 public class Text
                                 {
@@ -21296,7 +22297,7 @@ namespace RumbleModdingAPI.RMAPI
 
                             public class LCKVisiblitySetting
                             {
-                                public static GameObject GetGameObject() { return Social.GetGameObject().transform.GetChild(3).gameObject; }
+                                public static GameObject GetGameObject() { return Social.GetGameObject().transform.GetChild(2).gameObject; }
 
                                 public class Text
                                 {
@@ -21416,7 +22417,7 @@ namespace RumbleModdingAPI.RMAPI
 
                             public class OnlineStatusSetting
                             {
-                                public static GameObject GetGameObject() { return Social.GetGameObject().transform.GetChild(4).gameObject; }
+                                public static GameObject GetGameObject() { return Social.GetGameObject().transform.GetChild(3).gameObject; }
 
                                 public class Text
                                 {
@@ -24098,131 +25099,6 @@ namespace RumbleModdingAPI.RMAPI
                         public class MatchmakingText
                         {
                             public static GameObject GetGameObject() { return Screen.GetGameObject().transform.GetChild(0).gameObject; }
-                        }
-                    }
-
-                    public class TutorialChecklist
-                    {
-                        public static GameObject GetGameObject() { return MatchConsole.GetGameObject().transform.GetChild(13).gameObject; }
-
-                        public class TutorialChecklist_
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(0).gameObject; }
-                        }
-
-                        public class DisposableCollider
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(1).gameObject; }
-                        }
-
-                        public class DisposeVFX
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(2).gameObject; }
-                        }
-
-                        public class Content
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                            public class TitleText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(0).gameObject; }
-                            }
-
-                            public class MoveObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(1).gameObject; }
-                            }
-
-                            public class HowardObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(2).gameObject; }
-                            }
-
-                            public class PunchMeText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(3).gameObject; }
-                            }
-
-                            public class Checklist
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                public class ChecklistItem
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(0).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem1
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(1).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem2
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(2).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem3
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem4
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-                            }
                         }
                     }
                 }
@@ -29066,134 +29942,9 @@ namespace RumbleModdingAPI.RMAPI
                         }
                     }
 
-                    public class TutorialChecklist
-                    {
-                        public static GameObject GetGameObject() { return Parkboard.GetGameObject().transform.GetChild(5).gameObject; }
-
-                        public class TutorialChecklist_
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(0).gameObject; }
-                        }
-
-                        public class DisposableCollider
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(1).gameObject; }
-                        }
-
-                        public class DisposeVFX
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(2).gameObject; }
-                        }
-
-                        public class Content
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                            public class TitleText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(0).gameObject; }
-                            }
-
-                            public class MoveObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(1).gameObject; }
-                            }
-
-                            public class HowardObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(2).gameObject; }
-                            }
-
-                            public class PunchMeText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(3).gameObject; }
-                            }
-
-                            public class Checklist
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                public class ChecklistItem
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(0).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem1
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(1).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem2
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(2).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem3
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem4
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-                            }
-                        }
-                    }
-
                     public class ParkSearchUnavailableSlab
                     {
-                        public static GameObject GetGameObject() { return Parkboard.GetGameObject().transform.GetChild(6).gameObject; }
+                        public static GameObject GetGameObject() { return Parkboard.GetGameObject().transform.GetChild(5).gameObject; }
 
                         public class InfoText
                         {
@@ -29203,7 +29954,7 @@ namespace RumbleModdingAPI.RMAPI
 
                     public class ParkboardGYM
                     {
-                        public static GameObject GetGameObject() { return Parkboard.GetGameObject().transform.GetChild(7).gameObject; }
+                        public static GameObject GetGameObject() { return Parkboard.GetGameObject().transform.GetChild(6).gameObject; }
                     }
                 }
 
@@ -29213,12 +29964,12 @@ namespace RumbleModdingAPI.RMAPI
 
                     public class RingOrigin
                     {
-                        public static GameObject GetGameObject() { return INTERACTABLES.Howard.GetGameObject().transform.GetChild(0).gameObject; }
+                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(0).gameObject; }
                     }
 
                     public class PlayerDetection
                     {
-                        public static GameObject GetGameObject() { return INTERACTABLES.Howard.GetGameObject().transform.GetChild(1).gameObject; }
+                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(1).gameObject; }
 
                         public class Origin
                         {
@@ -29416,17 +30167,17 @@ namespace RumbleModdingAPI.RMAPI
 
                             public class Dummy
                             {
-                                public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(1).gameObject; }
+                                public static GameObject GetGameObject() { return DummyRoot.Howard.GetGameObject().transform.GetChild(1).gameObject; }
                             }
 
                             public class Howardfoot
                             {
-                                public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(2).gameObject; }
+                                public static GameObject GetGameObject() { return DummyRoot.Howard.GetGameObject().transform.GetChild(2).gameObject; }
                             }
 
                             public class HowardHPBar
                             {
-                                public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(3).gameObject; }
+                                public static GameObject GetGameObject() { return DummyRoot.Howard.GetGameObject().transform.GetChild(3).gameObject; }
 
                                 public class Mesh
                                 {
@@ -29670,131 +30421,6 @@ namespace RumbleModdingAPI.RMAPI
                             }
                         }
                     }
-
-                    public class TutorialChecklist
-                    {
-                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(4).gameObject; }
-
-                        public class TutorialChecklist_
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(0).gameObject; }
-                        }
-
-                        public class DisposableCollider
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(1).gameObject; }
-                        }
-
-                        public class DisposeVFX
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(2).gameObject; }
-                        }
-
-                        public class Content
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                            public class TitleText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(0).gameObject; }
-                            }
-
-                            public class MoveObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(1).gameObject; }
-                            }
-
-                            public class HowardObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(2).gameObject; }
-                            }
-
-                            public class PunchMeText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(3).gameObject; }
-                            }
-
-                            public class Checklist
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                public class ChecklistItem
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(0).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem1
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(1).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem2
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(2).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem3
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem4
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-                            }
-                        }
-                    }
                 }
 
                 public class Gearmarket
@@ -29950,6 +30576,16 @@ namespace RumbleModdingAPI.RMAPI
                                     public class AlreadyPurchasedtext
                                     {
                                         public static GameObject GetGameObject() { return AlreadyPurchasedLayout.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+                                }
+
+                                public class DemoLayout
+                                {
+                                    public static GameObject GetGameObject() { return ButtonUILayouts.GetGameObject().transform.GetChild(6).gameObject; }
+
+                                    public class AlreadyPurchasedtext
+                                    {
+                                        public static GameObject GetGameObject() { return DemoLayout.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
                                 }
                             }
@@ -32402,9 +33038,99 @@ namespace RumbleModdingAPI.RMAPI
                     }
                 }
 
-                public class PoseGhost
+                public class DemoSlab
                 {
                     public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(17).gameObject; }
+
+                    public class Moveselector
+                    {
+                        public static GameObject GetGameObject() { return DemoSlab.GetGameObject().transform.GetChild(0).gameObject; }
+
+                        public class WoodColliders
+                        {
+                            public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(0).gameObject; }
+                        }
+
+                        public class StoneColliders
+                        {
+                            public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
+
+                        public class MetalColliders
+                        {
+                            public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(2).gameObject; }
+                        }
+
+                        public class CenterPoint
+                        {
+                            public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(3).gameObject; }
+                        }
+                    }
+
+                    public class FullGameButton
+                    {
+                        public static GameObject GetGameObject() { return DemoSlab.GetGameObject().transform.GetChild(1).gameObject; }
+                    }
+
+                    public class Texts
+                    {
+                        public static GameObject GetGameObject() { return DemoSlab.GetGameObject().transform.GetChild(2).gameObject; }
+
+                        public class TextField
+                        {
+                            public static GameObject GetGameObject() { return Texts.GetGameObject().transform.GetChild(0).gameObject; }
+                        }
+
+                        public class TitleField
+                        {
+                            public static GameObject GetGameObject() { return Texts.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
+                    }
+
+                    public class ButtonStuff
+                    {
+                        public static GameObject GetGameObject() { return DemoSlab.GetGameObject().transform.GetChild(3).gameObject; }
+
+                        public class InteractionButton
+                        {
+                            public static GameObject GetGameObject() { return ButtonStuff.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class Button
+                            {
+                                public static GameObject GetGameObject() { return InteractionButton.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class LeftHandle
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class RightHandle
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Spring
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class TitleBar
+                        {
+                            public static GameObject GetGameObject() { return ButtonStuff.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
+
+                        public class TextField
+                        {
+                            public static GameObject GetGameObject() { return ButtonStuff.GetGameObject().transform.GetChild(2).gameObject; }
+                        }
+                    }
+                }
+
+                public class PoseGhost
+                {
+                    public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(18).gameObject; }
 
                     public class Ghost
                     {
@@ -32669,9 +33395,29 @@ namespace RumbleModdingAPI.RMAPI
                         {
                             public static GameObject GetGameObject() { return MoveLearnSelector.GetGameObject().transform.GetChild(1).gameObject; }
 
-                            public class Tooltip
+                            public class ContentAnchor
                             {
                                 public static GameObject GetGameObject() { return MoveIntroducedNotification.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Content
+                                {
+                                    public static GameObject GetGameObject() { return ContentAnchor.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class Backdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Text
+                                    {
+                                        public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+
+                            public class Tooltip
+                            {
+                                public static GameObject GetGameObject() { return MoveIntroducedNotification.GetGameObject().transform.GetChild(1).gameObject; }
                             }
                         }
 
@@ -33001,23 +33747,23 @@ namespace RumbleModdingAPI.RMAPI
                                             }
                                         }
 
-                                        public class MoveSelectorMove5
+                                        public class MoveSelectorMoveHop
                                         {
                                             public static GameObject GetGameObject() { return PageTwo.GetGameObject().transform.GetChild(5).gameObject; }
 
                                             public class FreshMoveUnlockIndicator
                                             {
-                                                public static GameObject GetGameObject() { return MoveSelectorMove5.GetGameObject().transform.GetChild(0).gameObject; }
+                                                public static GameObject GetGameObject() { return MoveSelectorMoveHop.GetGameObject().transform.GetChild(0).gameObject; }
                                             }
 
                                             public class PoseChangedIndicator
                                             {
-                                                public static GameObject GetGameObject() { return MoveSelectorMove5.GetGameObject().transform.GetChild(1).gameObject; }
+                                                public static GameObject GetGameObject() { return MoveSelectorMoveHop.GetGameObject().transform.GetChild(1).gameObject; }
                                             }
 
                                             public class AttentionPoint
                                             {
-                                                public static GameObject GetGameObject() { return MoveSelectorMove5.GetGameObject().transform.GetChild(2).gameObject; }
+                                                public static GameObject GetGameObject() { return MoveSelectorMoveHop.GetGameObject().transform.GetChild(2).gameObject; }
                                             }
                                         }
                                     }
@@ -33576,134 +34322,9 @@ namespace RumbleModdingAPI.RMAPI
                         }
                     }
 
-                    public class TutorialChecklist
-                    {
-                        public static GameObject GetGameObject() { return PoseGhost.GetGameObject().transform.GetChild(3).gameObject; }
-
-                        public class TutorialChecklist_
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(0).gameObject; }
-                        }
-
-                        public class DisposableCollider
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(1).gameObject; }
-                        }
-
-                        public class DisposeVFX
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(2).gameObject; }
-                        }
-
-                        public class Content
-                        {
-                            public static GameObject GetGameObject() { return TutorialChecklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                            public class TitleText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(0).gameObject; }
-                            }
-
-                            public class MoveObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(1).gameObject; }
-                            }
-
-                            public class HowardObjectiveText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(2).gameObject; }
-                            }
-
-                            public class PunchMeText
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(3).gameObject; }
-                            }
-
-                            public class Checklist
-                            {
-                                public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                public class ChecklistItem
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(0).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem1
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(1).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem1.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem2
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(2).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem2.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem3
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(3).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem3.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-
-                                public class ChecklistItem4
-                                {
-                                    public static GameObject GetGameObject() { return Checklist.GetGameObject().transform.GetChild(4).gameObject; }
-
-                                    public class Description
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(0).gameObject; }
-                                    }
-
-                                    public class Checkbox
-                                    {
-                                        public static GameObject GetGameObject() { return ChecklistItem4.GetGameObject().transform.GetChild(1).gameObject; }
-                                    }
-                                }
-                            }
-                        }
-                    }
-
                     public class PoseGhostArea
                     {
-                        public static GameObject GetGameObject() { return PoseGhost.GetGameObject().transform.GetChild(4).gameObject; }
+                        public static GameObject GetGameObject() { return PoseGhost.GetGameObject().transform.GetChild(3).gameObject; }
 
                         public class ForbiddenArea
                         {
@@ -33714,7 +34335,7 @@ namespace RumbleModdingAPI.RMAPI
 
                 public class Fruit
                 {
-                    public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(18).gameObject; }
+                    public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(19).gameObject; }
 
                     public class FruitVine
                     {
@@ -33859,7 +34480,7 @@ namespace RumbleModdingAPI.RMAPI
 
                 public class Bag
                 {
-                    public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(19).gameObject; }
+                    public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(20).gameObject; }
 
                     public class Bag_
                     {
@@ -33904,7 +34525,7 @@ namespace RumbleModdingAPI.RMAPI
 
                 public class PartyBoard
                 {
-                    public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(20).gameObject; }
+                    public static GameObject GetGameObject() { return INTERACTABLES.GetGameObject().transform.GetChild(21).gameObject; }
 
                     public class OfflineModeSlab
                     {
@@ -35036,9 +35657,149 @@ namespace RumbleModdingAPI.RMAPI
                 {
                     public static GameObject GetGameObject() { return TUTORIAL.GetGameObject().transform.GetChild(0).gameObject; }
 
-                    public class ToolTips
+                    public class RUMBLEStarterGuide
                     {
                         public static GameObject GetGameObject() { return Worldtutorials.GetGameObject().transform.GetChild(0).gameObject; }
+
+                        public class PreviousPageButton
+                        {
+                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class ButtonRock
+                            {
+                                public static GameObject GetGameObject() { return PreviousPageButton.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class PreviousText
+                            {
+                                public static GameObject GetGameObject() { return PreviousPageButton.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class InteractionButton1
+                            {
+                                public static GameObject GetGameObject() { return PreviousPageButton.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class Button
+                                {
+                                    public static GameObject GetGameObject() { return InteractionButton1.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftHandle
+                                    {
+                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightHandle
+                                    {
+                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Spring
+                                    {
+                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class NextPageButton
+                        {
+                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class ButtonRock
+                            {
+                                public static GameObject GetGameObject() { return NextPageButton.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class NextText
+                            {
+                                public static GameObject GetGameObject() { return NextPageButton.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class InteractionButton
+                            {
+                                public static GameObject GetGameObject() { return NextPageButton.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class Button
+                                {
+                                    public static GameObject GetGameObject() { return InteractionButton.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftHandle
+                                    {
+                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightHandle
+                                    {
+                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Spring
+                                    {
+                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class StarterGuide
+                        {
+                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(2).gameObject; }
+
+                            public class TitleSlab
+                            {
+                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class PageSlab
+                            {
+                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class ContentSlab
+                            {
+                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class Contents
+                            {
+                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                public class ThreeaMakingMoveCombos
+                                {
+                                    public static GameObject GetGameObject() { return Contents.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class ContentTextField
+                                    {
+                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class TitleTextField
+                                    {
+                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class SubtitleTextField
+                                    {
+                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class PageTextField
+                                    {
+                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(3).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class StarterGuideLightAnchor
+                        {
+                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(3).gameObject; }
+                        }
+                    }
+
+                    public class ToolTips
+                    {
+                        public static GameObject GetGameObject() { return Worldtutorials.GetGameObject().transform.GetChild(1).gameObject; }
 
                         public class TooltipDressingRoom
                         {
@@ -36018,7 +36779,7 @@ namespace RumbleModdingAPI.RMAPI
 
                     public class CombatCarvings
                     {
-                        public static GameObject GetGameObject() { return Worldtutorials.GetGameObject().transform.GetChild(1).gameObject; }
+                        public static GameObject GetGameObject() { return Worldtutorials.GetGameObject().transform.GetChild(2).gameObject; }
 
                         public class CombatCarvingPosture
                         {
@@ -36107,14 +36868,49 @@ namespace RumbleModdingAPI.RMAPI
                                         public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
 
-                                    public class Straightpose
+                                    public class IcorrectArmandHead
                                     {
                                         public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                        public class PosedplayerWrongHead
+                                        {
+                                            public static GameObject GetGameObject() { return IcorrectArmandHead.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class Straightpose
+                                        {
+                                            public static GameObject GetGameObject() { return IcorrectArmandHead.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
                                     }
 
-                                    public class Posedplayer
+                                    public class IcorrectHead
                                     {
                                         public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class PosedplayerWrongHead
+                                        {
+                                            public static GameObject GetGameObject() { return IcorrectHead.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class Straightpose
+                                        {
+                                            public static GameObject GetGameObject() { return IcorrectHead.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+
+                                    public class Correct
+                                    {
+                                        public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class Straightpose
+                                        {
+                                            public static GameObject GetGameObject() { return Correct.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class Posedplayer
+                                        {
+                                            public static GameObject GetGameObject() { return Correct.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
                                     }
                                 }
                             }
@@ -37159,26 +37955,11 @@ namespace RumbleModdingAPI.RMAPI
                                 }
                             }
                         }
-
-                        public class Ancorset1
-                        {
-                            public static GameObject GetGameObject() { return CombatCarvings.GetGameObject().transform.GetChild(12).gameObject; }
-                        }
-
-                        public class Ancorset2
-                        {
-                            public static GameObject GetGameObject() { return CombatCarvings.GetGameObject().transform.GetChild(13).gameObject; }
-                        }
                     }
-                }
-
-                public class Statictutorials
-                {
-                    public static GameObject GetGameObject() { return TUTORIAL.GetGameObject().transform.GetChild(1).gameObject; }
 
                     public class Measure
                     {
-                        public static GameObject GetGameObject() { return Statictutorials.GetGameObject().transform.GetChild(0).gameObject; }
+                        public static GameObject GetGameObject() { return Worldtutorials.GetGameObject().transform.GetChild(3).gameObject; }
 
                         public class Stonerumbleman1
                         {
@@ -37190,144 +37971,3989 @@ namespace RumbleModdingAPI.RMAPI
                             public static GameObject GetGameObject() { return Measure.GetGameObject().transform.GetChild(1).gameObject; }
                         }
                     }
+                }
 
-                    public class RUMBLEStarterGuide
+                public class OnboardingTutorial
+                {
+                    public static GameObject GetGameObject() { return TUTORIAL.GetGameObject().transform.GetChild(1).gameObject; }
+
+                    public class TutorialIntroSequence
                     {
-                        public static GameObject GetGameObject() { return Statictutorials.GetGameObject().transform.GetChild(1).gameObject; }
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(0).gameObject; }
 
-                        public class PreviousPageButton
+                        public class TutorialExplodeTrigger
                         {
-                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(0).gameObject; }
+                            public static GameObject GetGameObject() { return TutorialIntroSequence.GetGameObject().transform.GetChild(0).gameObject; }
+                        }
 
-                            public class ButtonRock
+                        public class IntroFX
+                        {
+                            public static GameObject GetGameObject() { return TutorialIntroSequence.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class ExplodeFinaleVFX
                             {
-                                public static GameObject GetGameObject() { return PreviousPageButton.GetGameObject().transform.GetChild(0).gameObject; }
+                                public static GameObject GetGameObject() { return IntroFX.GetGameObject().transform.GetChild(0).gameObject; }
                             }
 
-                            public class PreviousText
+                            public class VFXDustStructureImpact
                             {
-                                public static GameObject GetGameObject() { return PreviousPageButton.GetGameObject().transform.GetChild(1).gameObject; }
+                                public static GameObject GetGameObject() { return IntroFX.GetGameObject().transform.GetChild(1).gameObject; }
                             }
 
-                            public class InteractionButton1
+                            public class IntroExplodeProcessor
                             {
-                                public static GameObject GetGameObject() { return PreviousPageButton.GetGameObject().transform.GetChild(2).gameObject; }
+                                public static GameObject GetGameObject() { return IntroFX.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+                        }
 
-                                public class Button
+                        public class TutorialFadeIn
+                        {
+                            public static GameObject GetGameObject() { return TutorialIntroSequence.GetGameObject().transform.GetChild(2).gameObject; }
+                        }
+                    }
+
+                    public class TEXT
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(1).gameObject; }
+
+                        public class TutorialTextFieldWalking
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldWalking.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
                                 {
-                                    public static GameObject GetGameObject() { return InteractionButton1.GetGameObject().transform.GetChild(0).gameObject; }
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
 
-                                    public class LeftHandle
+                                    public class InstructionText
                                     {
-                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
 
-                                    public class RightHandle
+                                    public class InstructionBackdrop
                                     {
-                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
 
-                                    public class Spring
+                                    public class ComplimentBackground
                                     {
-                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
                                     }
                                 }
                             }
                         }
 
-                        public class NextPageButton
+                        public class Walking
                         {
-                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(1).gameObject; }
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
 
-                            public class ButtonRock
+                        public class TutorialTextFieldTurning
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(2).gameObject; }
+
+                            public class ScaleParent
                             {
-                                public static GameObject GetGameObject() { return NextPageButton.GetGameObject().transform.GetChild(0).gameObject; }
-                            }
+                                public static GameObject GetGameObject() { return TutorialTextFieldTurning.GetGameObject().transform.GetChild(0).gameObject; }
 
-                            public class NextText
-                            {
-                                public static GameObject GetGameObject() { return NextPageButton.GetGameObject().transform.GetChild(1).gameObject; }
-                            }
-
-                            public class InteractionButton
-                            {
-                                public static GameObject GetGameObject() { return NextPageButton.GetGameObject().transform.GetChild(2).gameObject; }
-
-                                public class Button
+                                public class Instruction
                                 {
-                                    public static GameObject GetGameObject() { return InteractionButton.GetGameObject().transform.GetChild(0).gameObject; }
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
 
-                                    public class LeftHandle
+                                    public class InstructionText
                                     {
-                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
 
-                                    public class RightHandle
+                                    public class InstructionBackdrop
                                     {
-                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
 
-                                    public class Spring
+                                    public class ComplimentBackground
                                     {
-                                        public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
                                     }
                                 }
                             }
                         }
 
-                        public class StarterGuide
+                        public class Turning
                         {
-                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(2).gameObject; }
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(3).gameObject; }
+                        }
 
-                            public class TitleSlab
+                        public class TutorialTextFieldDodging
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(4).gameObject; }
+
+                            public class ScaleParent
                             {
-                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(0).gameObject; }
-                            }
+                                public static GameObject GetGameObject() { return TutorialTextFieldDodging.GetGameObject().transform.GetChild(0).gameObject; }
 
-                            public class PageSlab
-                            {
-                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(1).gameObject; }
-                            }
-
-                            public class ContentSlab
-                            {
-                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(2).gameObject; }
-                            }
-
-                            public class Contents
-                            {
-                                public static GameObject GetGameObject() { return StarterGuide.GetGameObject().transform.GetChild(3).gameObject; }
-
-                                public class ThreeaMakingMoveCombos
+                                public class Instruction
                                 {
-                                    public static GameObject GetGameObject() { return Contents.GetGameObject().transform.GetChild(0).gameObject; }
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
 
-                                    public class ContentTextField
+                                    public class InstructionText
                                     {
-                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(0).gameObject; }
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
 
-                                    public class TitleTextField
+                                    public class InstructionBackdrop
                                     {
-                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(1).gameObject; }
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
                                     }
 
-                                    public class SubtitleTextField
+                                    public class ComplimentBackground
                                     {
-                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(2).gameObject; }
-                                    }
-
-                                    public class PageTextField
-                                    {
-                                        public static GameObject GetGameObject() { return ThreeaMakingMoveCombos.GetGameObject().transform.GetChild(3).gameObject; }
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
                                     }
                                 }
                             }
                         }
 
-                        public class StarterGuideLightAnchor
+                        public class Walkingfast
                         {
-                            public static GameObject GetGameObject() { return RUMBLEStarterGuide.GetGameObject().transform.GetChild(3).gameObject; }
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(5).gameObject; }
+                        }
+
+                        public class TutorialTextFieldStraight
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(6).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldStraight.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class STRAIGHT
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(7).gameObject; }
+                        }
+
+                        public class TutorialTextFieldDisc
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(8).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldDisc.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class DISK
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(9).gameObject; }
+                        }
+
+                        public class TutorialTextFieldPillar
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(10).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldPillar.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class PILLAR
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(11).gameObject; }
+                        }
+
+                        public class TutorialTextFieldBridgeA
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(12).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldBridgeA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class Diskbridge
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(13).gameObject; }
+                        }
+
+                        public class TutorialTextFieldBridgeB1
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(14).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldBridgeB1.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class PUZZLEa
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(15).gameObject; }
+                        }
+
+                        public class TutorialTextFieldBridgeB2
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(16).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldBridgeB2.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class PUZZLEb
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(17).gameObject; }
+                        }
+
+                        public class TutorialTextFieldHop
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(18).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldHop.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class HOP
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(19).gameObject; }
+                        }
+
+                        public class TutorialTextFieldMoveSelector
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(20).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldMoveSelector.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class Moveselector
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(21).gameObject; }
+                        }
+
+                        public class TutorialTextFieldKillHoward
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(22).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldKillHoward.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class HOWARDFight
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(23).gameObject; }
+                        }
+
+                        public class TutorialTextFieldWelcome
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(24).gameObject; }
+
+                            public class ScaleParent
+                            {
+                                public static GameObject GetGameObject() { return TutorialTextFieldWelcome.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Instruction
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class InstructionText
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class InstructionBackdrop
+                                    {
+                                        public static GameObject GetGameObject() { return Instruction.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Compliment
+                                {
+                                    public static GameObject GetGameObject() { return ScaleParent.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class ComplimentText
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class ComplimentBackground
+                                    {
+                                        public static GameObject GetGameObject() { return Compliment.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class WelcometoRUMBLE
+                        {
+                            public static GameObject GetGameObject() { return TEXT.GetGameObject().transform.GetChild(25).gameObject; }
+                        }
+                    }
+
+                    public class TutorialPath
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(2).gameObject; }
+
+                        public class WalkingCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class WalkingCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return WalkingCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class TurningCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class TurningCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return TurningCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class WalkingFastCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(2).gameObject; }
+
+                            public class WalkingFastCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return WalkingFastCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class StarightCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(3).gameObject; }
+
+                            public class StarightCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return StarightCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class DiskCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(4).gameObject; }
+
+                            public class DiskCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return DiskCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class PillarCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(5).gameObject; }
+
+                            public class PillarCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return PillarCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class TrippleBridgeCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(6).gameObject; }
+
+                            public class TrippleBridgeCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return TrippleBridgeCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class HopCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(7).gameObject; }
+
+                            public class HopCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return HopCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class HOWARDDualCheckpoint
+                        {
+                            public static GameObject GetGameObject() { return TutorialPath.GetGameObject().transform.GetChild(8).gameObject; }
+
+                            public class HOWARDDualCheckpointSpawnLocation
+                            {
+                                public static GameObject GetGameObject() { return HOWARDDualCheckpoint.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+                    }
+
+                    public class TutorialWalk
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(3).gameObject; }
+
+                        public class PillarSpawner7
+                        {
+                            public static GameObject GetGameObject() { return TutorialWalk.GetGameObject().transform.GetChild(0).gameObject; }
+                        }
+
+                        public class PillarSpawner8
+                        {
+                            public static GameObject GetGameObject() { return TutorialWalk.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
+
+                        public class PillarSpawner11
+                        {
+                            public static GameObject GetGameObject() { return TutorialWalk.GetGameObject().transform.GetChild(2).gameObject; }
+                        }
+
+                        public class PillarSpawner9
+                        {
+                            public static GameObject GetGameObject() { return TutorialWalk.GetGameObject().transform.GetChild(3).gameObject; }
+                        }
+
+                        public class HowardSimplerepeat1Move
+                        {
+                            public static GameObject GetGameObject() { return TutorialWalk.GetGameObject().transform.GetChild(4).gameObject; }
+
+                            public class PlayerDetection
+                            {
+                                public static GameObject GetGameObject() { return HowardSimplerepeat1Move.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Origina
+                                {
+                                    public static GameObject GetGameObject() { return PlayerDetection.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class Originb
+                                {
+                                    public static GameObject GetGameObject() { return PlayerDetection.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+                            }
+
+                            public class DummyRoot
+                            {
+                                public static GameObject GetGameObject() { return HowardSimplerepeat1Move.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                public class StructureCleanupOrigin
+                                {
+                                    public static GameObject GetGameObject() { return DummyRoot.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class HowardMovementSparks
+                                {
+                                    public static GameObject GetGameObject() { return DummyRoot.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Howard
+                                {
+                                    public static GameObject GetGameObject() { return DummyRoot.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                    public class Armature
+                                    {
+                                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                        public class Stand
+                                        {
+                                            public static GameObject GetGameObject() { return Armature.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class Base
+                                            {
+                                                public static GameObject GetGameObject() { return Stand.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class Shaft
+                                                {
+                                                    public static GameObject GetGameObject() { return Base.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class Torso
+                                                    {
+                                                        public static GameObject GetGameObject() { return Shaft.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class NeckBend
+                                                        {
+                                                            public static GameObject GetGameObject() { return Torso.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class NeckTwist
+                                                            {
+                                                                public static GameObject GetGameObject() { return NeckBend.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class NeckPivot
+                                                                {
+                                                                    public static GameObject GetGameObject() { return NeckTwist.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class Head
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return NeckPivot.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                        public class AttentionPoint
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return Head.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                        }
+
+                                                                        public class AttentionPoint1
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return Head.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+
+                                                            public class HowardZapVFX
+                                                            {
+                                                                public static GameObject GetGameObject() { return NeckBend.GetGameObject().transform.GetChild(1).gameObject; }
+                                                            }
+
+                                                            public class HowardStartupSFX
+                                                            {
+                                                                public static GameObject GetGameObject() { return NeckBend.GetGameObject().transform.GetChild(2).gameObject; }
+                                                            }
+                                                        }
+
+                                                        public class ShoulderBendl
+                                                        {
+                                                            public static GameObject GetGameObject() { return Torso.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                            public class ShoulderTwistl
+                                                            {
+                                                                public static GameObject GetGameObject() { return ShoulderBendl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class ArmBendl
+                                                                {
+                                                                    public static GameObject GetGameObject() { return ShoulderTwistl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class ArmTwistl
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return ArmBendl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                        public class ForearmBendl
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return ArmTwistl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                            public class ForearmTwistl
+                                                                            {
+                                                                                public static GameObject GetGameObject() { return ForearmBendl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                public class Wristl
+                                                                                {
+                                                                                    public static GameObject GetGameObject() { return ForearmTwistl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                    public class Handl
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristl.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                                    }
+
+                                                                                    public class AttentionPoint
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristl.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+
+                                                        public class ShoulderBendr
+                                                        {
+                                                            public static GameObject GetGameObject() { return Torso.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                            public class ShoulderTwistr
+                                                            {
+                                                                public static GameObject GetGameObject() { return ShoulderBendr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class ArmBendr
+                                                                {
+                                                                    public static GameObject GetGameObject() { return ShoulderTwistr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class ArmTwistr
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return ArmBendr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                        public class ForearmBendr
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return ArmTwistr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                            public class ForearmTwistr
+                                                                            {
+                                                                                public static GameObject GetGameObject() { return ForearmBendr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                public class Wristr
+                                                                                {
+                                                                                    public static GameObject GetGameObject() { return ForearmTwistr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                    public class Handr
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristr.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                                    }
+
+                                                                                    public class AttentionPoint
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristr.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class Legl
+                                            {
+                                                public static GameObject GetGameObject() { return Stand.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class Kneel
+                                                {
+                                                    public static GameObject GetGameObject() { return Legl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class Footl
+                                                    {
+                                                        public static GameObject GetGameObject() { return Kneel.GetGameObject().transform.GetChild(0).gameObject; }
+                                                    }
+                                                }
+                                            }
+
+                                            public class Legr
+                                            {
+                                                public static GameObject GetGameObject() { return Stand.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class Kneer
+                                                {
+                                                    public static GameObject GetGameObject() { return Legr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class Footr
+                                                    {
+                                                        public static GameObject GetGameObject() { return Kneer.GetGameObject().transform.GetChild(0).gameObject; }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    public class Dummy
+                                    {
+                                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class HowardHPBar
+                                    {
+                                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class Mesh
+                                        {
+                                            public static GameObject GetGameObject() { return HowardHPBar.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    public class TutorialSTRAIGHT
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(4).gameObject; }
+
+                        public class Structures
+                        {
+                            public static GameObject GetGameObject() { return TutorialSTRAIGHT.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class PillarSpawnerInstant2
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class PillarSpawner4
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class PillarSpawner6
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class PillarSpawner5
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class PillarSpawner
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class PillarSpawner3
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+
+                            public class PillarSpawner1
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(6).gameObject; }
+                            }
+
+                            public class PillarSpawner2
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(7).gameObject; }
+                            }
+                        }
+
+                        public class PoseGhostStraight
+                        {
+                            public static GameObject GetGameObject() { return TutorialSTRAIGHT.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class StaticGhost
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostStraight.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class VR
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class LeftController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return LeftController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class RightController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return RightController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class Headset
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return Headset.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Visuals
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Asuraghostleft
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Asuraghostright
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Poseghostbody
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Skelington
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class BonePelvis
+                                        {
+                                            public static GameObject GetGameObject() { return Skelington.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class BoneHipL
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class BoneKneeL
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneHipR
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class BoneKneeR
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneSpineA
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class BoneChest
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneSpineA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneNeck
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneHead
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneNeck.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                        public class BoneShoulderL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmL
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaL
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                        public class BoneShoulderR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmR
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaR
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostposition
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostStraight.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class Errormessage
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostStraight.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class ErrorMessage
+                                {
+                                    public static GameObject GetGameObject() { return Errormessage.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class Extraexplanation
+                        {
+                            public static GameObject GetGameObject() { return TutorialSTRAIGHT.GetGameObject().transform.GetChild(2).gameObject; }
+
+                            public class CombatCarvingPoses
+                            {
+                                public static GameObject GetGameObject() { return Extraexplanation.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Carvingfoot
+                                {
+                                    public static GameObject GetGameObject() { return CombatCarvingPoses.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class Pedistal
+                                    {
+                                        public static GameObject GetGameObject() { return Carvingfoot.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Title
+                                    {
+                                        public static GameObject GetGameObject() { return Carvingfoot.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                        public class NameCanvas
+                                        {
+                                            public static GameObject GetGameObject() { return Title.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class CarvingHeadParent
+                                {
+                                    public static GameObject GetGameObject() { return CombatCarvingPoses.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class PosesCarvinghead
+                                    {
+                                        public static GameObject GetGameObject() { return CarvingHeadParent.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                        public class Floor1
+                                        {
+                                            public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class IcorrectArmandHead
+                                        {
+                                            public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                            public class PosedplayerWrongHead
+                                            {
+                                                public static GameObject GetGameObject() { return IcorrectArmandHead.GetGameObject().transform.GetChild(0).gameObject; }
+                                            }
+
+                                            public class Straightpose
+                                            {
+                                                public static GameObject GetGameObject() { return IcorrectArmandHead.GetGameObject().transform.GetChild(1).gameObject; }
+                                            }
+                                        }
+
+                                        public class IcorrectHead
+                                        {
+                                            public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                            public class PosedplayerWrongHead
+                                            {
+                                                public static GameObject GetGameObject() { return IcorrectHead.GetGameObject().transform.GetChild(0).gameObject; }
+                                            }
+
+                                            public class Straightpose
+                                            {
+                                                public static GameObject GetGameObject() { return IcorrectHead.GetGameObject().transform.GetChild(1).gameObject; }
+                                            }
+                                        }
+
+                                        public class Correct
+                                        {
+                                            public static GameObject GetGameObject() { return PosesCarvinghead.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                            public class Straightpose
+                                            {
+                                                public static GameObject GetGameObject() { return Correct.GetGameObject().transform.GetChild(0).gameObject; }
+                                            }
+
+                                            public class Posedplayer
+                                            {
+                                                public static GameObject GetGameObject() { return Correct.GetGameObject().transform.GetChild(1).gameObject; }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    public class TutorialDISC
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(5).gameObject; }
+
+                        public class PoseGhostDisc
+                        {
+                            public static GameObject GetGameObject() { return TutorialDISC.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class StaticGhost
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostDisc.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class VR
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class LeftController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return LeftController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class RightController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return RightController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class Headset
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return Headset.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Visuals
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Asuraghostleft
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Asuraghostright
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Poseghostbody
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Skelington
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class BonePelvis
+                                        {
+                                            public static GameObject GetGameObject() { return Skelington.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class BoneHipL
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class BoneKneeL
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneHipR
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class BoneKneeR
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneSpineA
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class BoneChest
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneSpineA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneNeck
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneHead
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneNeck.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                        public class BoneShoulderL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmL
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaL
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                        public class BoneShoulderR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmR
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaR
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostposition
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostDisc.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class Errormessage
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostDisc.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class ErrorMessage
+                                {
+                                    public static GameObject GetGameObject() { return Errormessage.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class TargetSpawnerStatic
+                        {
+                            public static GameObject GetGameObject() { return TutorialDISC.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
+
+                        public class TutorialDiscbridge
+                        {
+                            public static GameObject GetGameObject() { return TutorialDISC.GetGameObject().transform.GetChild(2).gameObject; }
+
+                            public class Bridgecollission
+                            {
+                                public static GameObject GetGameObject() { return TutorialDiscbridge.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Planks
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class Girdira
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Girdirb
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(2).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class fxLocationa
+                        {
+                            public static GameObject GetGameObject() { return TutorialDISC.GetGameObject().transform.GetChild(3).gameObject; }
+                        }
+
+                        public class fxLocationb
+                        {
+                            public static GameObject GetGameObject() { return TutorialDISC.GetGameObject().transform.GetChild(4).gameObject; }
+                        }
+                    }
+
+                    public class TutorialPILLAR
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(6).gameObject; }
+
+                        public class Doublepillar
+                        {
+                            public static GameObject GetGameObject() { return TutorialPILLAR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class PillarSpawner
+                            {
+                                public static GameObject GetGameObject() { return Doublepillar.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class PillarSpawnerInstant
+                            {
+                                public static GameObject GetGameObject() { return Doublepillar.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+                        }
+
+                        public class TutorialPillarliftb
+                        {
+                            public static GameObject GetGameObject() { return TutorialPILLAR.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class fxlocation
+                            {
+                                public static GameObject GetGameObject() { return TutorialPillarliftb.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class TuttorialPillarlifta
+                        {
+                            public static GameObject GetGameObject() { return TutorialPILLAR.GetGameObject().transform.GetChild(2).gameObject; }
+                        }
+
+                        public class PoseGhostPillar
+                        {
+                            public static GameObject GetGameObject() { return TutorialPILLAR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                            public class StaticGhost
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostPillar.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class VR
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class LeftController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return LeftController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class RightController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return RightController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class Headset
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return Headset.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Visuals
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Asuraghostleft
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Asuraghostright
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Poseghostbody
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Skelington
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class BonePelvis
+                                        {
+                                            public static GameObject GetGameObject() { return Skelington.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class BoneHipL
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class BoneKneeL
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneHipR
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class BoneKneeR
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneSpineA
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class BoneChest
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneSpineA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneNeck
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneHead
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneNeck.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                        public class BoneShoulderL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmL
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaL
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                        public class BoneShoulderR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmR
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaR
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostposition
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostPillar.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class Errormessage
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostPillar.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class ErrorMessage
+                                {
+                                    public static GameObject GetGameObject() { return Errormessage.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+                            }
+                        }
+                    }
+
+                    public class TutorialStructureClimb
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(7).gameObject; }
+
+                        public class TutorialStructureclimbBridge
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class Bridgecollission
+                            {
+                                public static GameObject GetGameObject() { return TutorialStructureclimbBridge.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Planks
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class PlayerKill
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class StructureKill
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(2).gameObject; }
+                                }
+
+                                public class Girdira
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(3).gameObject; }
+                                }
+
+                                public class Girdirb
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(4).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class Structureclimbridgecollision
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class Ridge
+                            {
+                                public static GameObject GetGameObject() { return Structureclimbridgecollision.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class CubeSpawnerInstant
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(2).gameObject; }
+                        }
+
+                        public class Structures
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(3).gameObject; }
+
+                            public class PillarSpawner7
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class PillarSpawner10
+                            {
+                                public static GameObject GetGameObject() { return Structures.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+                        }
+
+                        public class PoseGhostStraight
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(4).gameObject; }
+
+                            public class StaticGhost
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostStraight.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class VR
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class LeftController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return LeftController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class RightController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return RightController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class Headset
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return Headset.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Visuals
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Asuraghostleft
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Asuraghostright
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Poseghostbody
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Skelington
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class BonePelvis
+                                        {
+                                            public static GameObject GetGameObject() { return Skelington.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class BoneHipL
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class BoneKneeL
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneHipR
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class BoneKneeR
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneSpineA
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class BoneChest
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneSpineA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneNeck
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneHead
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneNeck.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                        public class BoneShoulderL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmL
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaL
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                        public class BoneShoulderR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmR
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaR
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostposition
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostStraight.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class Errormessage
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostStraight.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class ErrorMessage
+                                {
+                                    public static GameObject GetGameObject() { return Errormessage.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class PoseGhostPillar
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(5).gameObject; }
+
+                            public class StaticGhost
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostPillar.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class VR
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class LeftController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return LeftController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class RightController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return RightController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class Headset
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return Headset.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Visuals
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Asuraghostleft
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Asuraghostright
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Poseghostbody
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Skelington
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class BonePelvis
+                                        {
+                                            public static GameObject GetGameObject() { return Skelington.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class BoneHipL
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class BoneKneeL
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneHipR
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class BoneKneeR
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneSpineA
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class BoneChest
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneSpineA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneNeck
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneHead
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneNeck.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                        public class BoneShoulderL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmL
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaL
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                        public class BoneShoulderR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmR
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaR
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostposition
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostPillar.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class Errormessage
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostPillar.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class ErrorMessage
+                                {
+                                    public static GameObject GetGameObject() { return Errormessage.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class fxLocationa
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(6).gameObject; }
+                        }
+
+                        public class fxLocationb
+                        {
+                            public static GameObject GetGameObject() { return TutorialStructureClimb.GetGameObject().transform.GetChild(7).gameObject; }
+                        }
+                    }
+
+                    public class TutorialPuzzle
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(8).gameObject; }
+
+                        public class TutorialBigbridgea
+                        {
+                            public static GameObject GetGameObject() { return TutorialPuzzle.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class Bridgecollission
+                            {
+                                public static GameObject GetGameObject() { return TutorialBigbridgea.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Planks
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class Girdira
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Girdirb
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(2).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class TutorialBigbridgeB
+                        {
+                            public static GameObject GetGameObject() { return TutorialPuzzle.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class Bridgecollission
+                            {
+                                public static GameObject GetGameObject() { return TutorialBigbridgeB.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Planks
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class Girdira
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Girdirb
+                                {
+                                    public static GameObject GetGameObject() { return Bridgecollission.GetGameObject().transform.GetChild(2).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class PillarSpawnerInstant1
+                        {
+                            public static GameObject GetGameObject() { return TutorialPuzzle.GetGameObject().transform.GetChild(2).gameObject; }
+                        }
+
+                        public class Doublepillar1
+                        {
+                            public static GameObject GetGameObject() { return TutorialPuzzle.GetGameObject().transform.GetChild(3).gameObject; }
+
+                            public class PillarSpawner
+                            {
+                                public static GameObject GetGameObject() { return Doublepillar1.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class PillarSpawnerInstant
+                            {
+                                public static GameObject GetGameObject() { return Doublepillar1.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+                        }
+
+                        public class fxLocationa1
+                        {
+                            public static GameObject GetGameObject() { return TutorialPuzzle.GetGameObject().transform.GetChild(4).gameObject; }
+                        }
+
+                        public class fxLocationa2
+                        {
+                            public static GameObject GetGameObject() { return TutorialPuzzle.GetGameObject().transform.GetChild(5).gameObject; }
+                        }
+
+                        public class fxLocationb2
+                        {
+                            public static GameObject GetGameObject() { return TutorialPuzzle.GetGameObject().transform.GetChild(6).gameObject; }
+                        }
+                    }
+
+                    public class TutorialHOP
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(9).gameObject; }
+
+                        public class PoseGhostHop
+                        {
+                            public static GameObject GetGameObject() { return TutorialHOP.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class StaticGhost
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostHop.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class VR
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class LeftController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return LeftController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class RightController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return RightController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class Headset
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return Headset.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Visuals
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Asuraghostleft
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Asuraghostright
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Poseghostbody
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Skelington
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class BonePelvis
+                                        {
+                                            public static GameObject GetGameObject() { return Skelington.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class BoneHipL
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class BoneKneeL
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneHipR
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class BoneKneeR
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneSpineA
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class BoneChest
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneSpineA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneNeck
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneHead
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneNeck.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                        public class BoneShoulderL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmL
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaL
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                        public class BoneShoulderR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmR
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaR
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostposition
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostHop.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class Errormessage
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostHop.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class ErrorMessage
+                                {
+                                    public static GameObject GetGameObject() { return Errormessage.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+                            }
+                        }
+                    }
+
+                    public class TutorialBossfight
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(10).gameObject; }
+
+                        public class HowardTutorialBoss
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class PlayerDetection
+                            {
+                                public static GameObject GetGameObject() { return HowardTutorialBoss.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class Origin
+                                {
+                                    public static GameObject GetGameObject() { return PlayerDetection.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class Origin_
+                                {
+                                    public static GameObject GetGameObject() { return PlayerDetection.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+                            }
+
+                            public class DummyRoot
+                            {
+                                public static GameObject GetGameObject() { return HowardTutorialBoss.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                public class StructureCleanupOrigin
+                                {
+                                    public static GameObject GetGameObject() { return DummyRoot.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class HowardMovementSparks
+                                {
+                                    public static GameObject GetGameObject() { return DummyRoot.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Howard
+                                {
+                                    public static GameObject GetGameObject() { return DummyRoot.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                    public class Armature
+                                    {
+                                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                        public class Stand
+                                        {
+                                            public static GameObject GetGameObject() { return Armature.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class Base
+                                            {
+                                                public static GameObject GetGameObject() { return Stand.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class Shaft
+                                                {
+                                                    public static GameObject GetGameObject() { return Base.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class Torso
+                                                    {
+                                                        public static GameObject GetGameObject() { return Shaft.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class NeckBend
+                                                        {
+                                                            public static GameObject GetGameObject() { return Torso.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class NeckTwist
+                                                            {
+                                                                public static GameObject GetGameObject() { return NeckBend.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class NeckPivot
+                                                                {
+                                                                    public static GameObject GetGameObject() { return NeckTwist.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class Head
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return NeckPivot.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                        public class AttentionPoint
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return Head.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                        }
+
+                                                                        public class AttentionPoint1
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return Head.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+
+                                                        public class ShoulderBendl
+                                                        {
+                                                            public static GameObject GetGameObject() { return Torso.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                            public class ShoulderTwistl
+                                                            {
+                                                                public static GameObject GetGameObject() { return ShoulderBendl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class ArmBendl
+                                                                {
+                                                                    public static GameObject GetGameObject() { return ShoulderTwistl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class ArmTwistl
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return ArmBendl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                        public class ForearmBendl
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return ArmTwistl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                            public class ForearmTwistl
+                                                                            {
+                                                                                public static GameObject GetGameObject() { return ForearmBendl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                public class Wristl
+                                                                                {
+                                                                                    public static GameObject GetGameObject() { return ForearmTwistl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                    public class Handl
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristl.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                                    }
+
+                                                                                    public class AttentionPoint
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristl.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+
+                                                        public class ShoulderBendr
+                                                        {
+                                                            public static GameObject GetGameObject() { return Torso.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                            public class ShoulderTwistr
+                                                            {
+                                                                public static GameObject GetGameObject() { return ShoulderBendr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class ArmBendr
+                                                                {
+                                                                    public static GameObject GetGameObject() { return ShoulderTwistr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class ArmTwistr
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return ArmBendr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                        public class ForearmBendr
+                                                                        {
+                                                                            public static GameObject GetGameObject() { return ArmTwistr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                            public class ForearmTwistr
+                                                                            {
+                                                                                public static GameObject GetGameObject() { return ForearmBendr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                public class Wristr
+                                                                                {
+                                                                                    public static GameObject GetGameObject() { return ForearmTwistr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                                    public class Handr
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristr.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                                    }
+
+                                                                                    public class AttentionPoint
+                                                                                    {
+                                                                                        public static GameObject GetGameObject() { return Wristr.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class Legl
+                                            {
+                                                public static GameObject GetGameObject() { return Stand.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class Kneel
+                                                {
+                                                    public static GameObject GetGameObject() { return Legl.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class Footl
+                                                    {
+                                                        public static GameObject GetGameObject() { return Kneel.GetGameObject().transform.GetChild(0).gameObject; }
+                                                    }
+                                                }
+                                            }
+
+                                            public class Legr
+                                            {
+                                                public static GameObject GetGameObject() { return Stand.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class Kneer
+                                                {
+                                                    public static GameObject GetGameObject() { return Legr.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class Footr
+                                                    {
+                                                        public static GameObject GetGameObject() { return Kneer.GetGameObject().transform.GetChild(0).gameObject; }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    public class Dummy
+                                    {
+                                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class HowardHPBar
+                                    {
+                                        public static GameObject GetGameObject() { return Howard.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class Mesh
+                                        {
+                                            public static GameObject GetGameObject() { return HowardHPBar.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class MinigameConfettiVFX
+                            {
+                                public static GameObject GetGameObject() { return HowardTutorialBoss.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+                        }
+
+                        public class PillarSpawner
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
+
+                        public class Wall
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(2).gameObject; }
+
+                            public class LargeRock
+                            {
+                                public static GameObject GetGameObject() { return Wall.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+
+                            public class LargeRock1
+                            {
+                                public static GameObject GetGameObject() { return Wall.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class LargeRock2
+                            {
+                                public static GameObject GetGameObject() { return Wall.GetGameObject().transform.GetChild(2).gameObject; }
+                            }
+
+                            public class LargeRock3
+                            {
+                                public static GameObject GetGameObject() { return Wall.GetGameObject().transform.GetChild(3).gameObject; }
+                            }
+
+                            public class SmallRock
+                            {
+                                public static GameObject GetGameObject() { return Wall.GetGameObject().transform.GetChild(4).gameObject; }
+                            }
+
+                            public class SmallRock1
+                            {
+                                public static GameObject GetGameObject() { return Wall.GetGameObject().transform.GetChild(5).gameObject; }
+                            }
+                        }
+
+                        public class RevealBreak
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(3).gameObject; }
+                        }
+
+                        public class LargeRockSpawnerGrounded
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(4).gameObject; }
+                        }
+
+                        public class LargeRockSpawnerGrounded2
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(5).gameObject; }
+                        }
+
+                        public class LargeRockSpawnerGrounded3
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(6).gameObject; }
+                        }
+
+                        public class LargeRockSpawnerGrounded1
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(7).gameObject; }
+                        }
+
+                        public class Structuredrop
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(8).gameObject; }
+
+                            public class HowardStructureDrop
+                            {
+                                public static GameObject GetGameObject() { return Structuredrop.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+
+                        public class LargeRockSpawnTrigger
+                        {
+                            public static GameObject GetGameObject() { return TutorialBossfight.GetGameObject().transform.GetChild(9).gameObject; }
+                        }
+                    }
+
+                    public class TutorialPoseGhostVariant
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(11).gameObject; }
+
+                        public class Ghost
+                        {
+                            public static GameObject GetGameObject() { return TutorialPoseGhostVariant.GetGameObject().transform.GetChild(0).gameObject; }
+
+                            public class StaticGhost
+                            {
+                                public static GameObject GetGameObject() { return Ghost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class VR
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class LeftFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class RightFoot
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class LeftController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return LeftController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class RightController
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return RightController.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class Headset
+                                    {
+                                        public static GameObject GetGameObject() { return VR.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                        public class IkTarget
+                                        {
+                                            public static GameObject GetGameObject() { return Headset.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Visuals
+                                {
+                                    public static GameObject GetGameObject() { return StaticGhost.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Asuraghostleft
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Asuraghostright
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Poseghostbody
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Skelington
+                                    {
+                                        public static GameObject GetGameObject() { return Visuals.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                        public class BonePelvis
+                                        {
+                                            public static GameObject GetGameObject() { return Skelington.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class BoneHipL
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class BoneKneeL
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneHipR
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class BoneKneeR
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneHipR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneFootR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneKneeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneToeR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneFootR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            public class BoneSpineA
+                                            {
+                                                public static GameObject GetGameObject() { return BonePelvis.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class BoneChest
+                                                {
+                                                    public static GameObject GetGameObject() { return BoneSpineA.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                    public class BoneNeck
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                        public class BoneHead
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneNeck.GetGameObject().transform.GetChild(0).gameObject; }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeL
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                        public class BoneShoulderL
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmL
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaL
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmL.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaL.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    public class BoneShoulderbladeR
+                                                    {
+                                                        public static GameObject GetGameObject() { return BoneChest.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                        public class BoneShoulderR
+                                                        {
+                                                            public static GameObject GetGameObject() { return BoneShoulderbladeR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                            public class BoneLowerarmR
+                                                            {
+                                                                public static GameObject GetGameObject() { return BoneShoulderR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                public class BoneHandAlphaR
+                                                                {
+                                                                    public static GameObject GetGameObject() { return BoneLowerarmR.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                                    public class PGPoseCompleteSuccses
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(0).gameObject; }
+                                                                    }
+
+                                                                    public class PGPoseCompleteSlow
+                                                                    {
+                                                                        public static GameObject GetGameObject() { return BoneHandAlphaR.GetGameObject().transform.GetChild(1).gameObject; }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostposition
+                            {
+                                public static GameObject GetGameObject() { return Ghost.GetGameObject().transform.GetChild(1).gameObject; }
+                            }
+
+                            public class Errormessage
+                            {
+                                public static GameObject GetGameObject() { return Ghost.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class ErrorMessage
+                                {
+                                    public static GameObject GetGameObject() { return Errormessage.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+                            }
+                        }
+
+                        public class Timer
+                        {
+                            public static GameObject GetGameObject() { return TutorialPoseGhostVariant.GetGameObject().transform.GetChild(1).gameObject; }
+                        }
+
+                        public class MoveLearnSelector
+                        {
+                            public static GameObject GetGameObject() { return TutorialPoseGhostVariant.GetGameObject().transform.GetChild(2).gameObject; }
+
+                            public class PoseChangedNotification
+                            {
+                                public static GameObject GetGameObject() { return MoveLearnSelector.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class ContentAnchor
+                                {
+                                    public static GameObject GetGameObject() { return PoseChangedNotification.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class Content
+                                    {
+                                        public static GameObject GetGameObject() { return ContentAnchor.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                        public class Backdrop
+                                        {
+                                            public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class Text
+                                        {
+                                            public static GameObject GetGameObject() { return Content.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Tooltip
+                                {
+                                    public static GameObject GetGameObject() { return PoseChangedNotification.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+                            }
+
+                            public class Model
+                            {
+                                public static GameObject GetGameObject() { return MoveLearnSelector.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                public class Gear
+                                {
+                                    public static GameObject GetGameObject() { return Model.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class Pin
+                                {
+                                    public static GameObject GetGameObject() { return Model.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Handle
+                                    {
+                                        public static GameObject GetGameObject() { return Pin.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                        public class HandleParent
+                                        {
+                                            public static GameObject GetGameObject() { return Handle.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class RightHandle
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(0).gameObject; }
+                                            }
+
+                                            public class LeftHandle
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(1).gameObject; }
+                                            }
+
+                                            public class AttentionPoint
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(2).gameObject; }
+                                            }
+                                        }
+                                    }
+
+                                    public class ScopeCenterPoint
+                                    {
+                                        public static GameObject GetGameObject() { return Pin.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Moveselector
+                                {
+                                    public static GameObject GetGameObject() { return Model.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                    public class WoodColliders
+                                    {
+                                        public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class StoneColliders
+                                    {
+                                        public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class MetalColliders
+                                    {
+                                        public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class CenterPoint
+                                    {
+                                        public static GameObject GetGameObject() { return Moveselector.GetGameObject().transform.GetChild(3).gameObject; }
+                                    }
+                                }
+
+                                public class Rail
+                                {
+                                    public static GameObject GetGameObject() { return Model.GetGameObject().transform.GetChild(3).gameObject; }
+                                }
+
+                                public class Screw
+                                {
+                                    public static GameObject GetGameObject() { return Model.GetGameObject().transform.GetChild(4).gameObject; }
+                                }
+
+                                public class UI
+                                {
+                                    public static GameObject GetGameObject() { return Model.GetGameObject().transform.GetChild(5).gameObject; }
+
+                                    public class MoveNameText
+                                    {
+                                        public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Moves
+                                    {
+                                        public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                        public class PageOne
+                                        {
+                                            public static GameObject GetGameObject() { return Moves.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class MoveSelectorMoveDisc
+                                            {
+                                                public static GameObject GetGameObject() { return PageOne.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                                public class FreshMoveUnlockIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveDisc.GetGameObject().transform.GetChild(0).gameObject; }
+                                                }
+
+                                                public class PoseChangedIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveDisc.GetGameObject().transform.GetChild(1).gameObject; }
+                                                }
+
+                                                public class AttentionPoint
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveDisc.GetGameObject().transform.GetChild(2).gameObject; }
+                                                }
+                                            }
+
+                                            public class MoveSelectorMoveHop
+                                            {
+                                                public static GameObject GetGameObject() { return PageOne.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                                public class FreshMoveUnlockIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveHop.GetGameObject().transform.GetChild(0).gameObject; }
+                                                }
+
+                                                public class PoseChangedIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveHop.GetGameObject().transform.GetChild(1).gameObject; }
+                                                }
+
+                                                public class AttentionPoint
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveHop.GetGameObject().transform.GetChild(2).gameObject; }
+                                                }
+                                            }
+
+                                            public class MoveSelectorMovePillar
+                                            {
+                                                public static GameObject GetGameObject() { return PageOne.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                                public class FreshMoveUnlockIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMovePillar.GetGameObject().transform.GetChild(0).gameObject; }
+                                                }
+
+                                                public class PoseChangedIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMovePillar.GetGameObject().transform.GetChild(1).gameObject; }
+                                                }
+
+                                                public class AttentionPoint
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMovePillar.GetGameObject().transform.GetChild(2).gameObject; }
+                                                }
+                                            }
+
+                                            public class MoveSelectorMoveStraight
+                                            {
+                                                public static GameObject GetGameObject() { return PageOne.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                                public class FreshMoveUnlockIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveStraight.GetGameObject().transform.GetChild(0).gameObject; }
+                                                }
+
+                                                public class PoseChangedIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveStraight.GetGameObject().transform.GetChild(1).gameObject; }
+                                                }
+
+                                                public class AttentionPoint
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveStraight.GetGameObject().transform.GetChild(2).gameObject; }
+                                                }
+                                            }
+
+                                            public class MoveSelectorMoveSprinting
+                                            {
+                                                public static GameObject GetGameObject() { return PageOne.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                                public class FreshMoveUnlockIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveSprinting.GetGameObject().transform.GetChild(0).gameObject; }
+                                                }
+
+                                                public class PoseChangedIndicator
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveSprinting.GetGameObject().transform.GetChild(1).gameObject; }
+                                                }
+
+                                                public class AttentionPoint
+                                                {
+                                                    public static GameObject GetGameObject() { return MoveSelectorMoveSprinting.GetGameObject().transform.GetChild(2).gameObject; }
+                                                }
+                                            }
+                                        }
+                                    }
+
+                                    public class TextChangeVFX
+                                    {
+                                        public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class PageChangeVFX
+                                    {
+                                        public static GameObject GetGameObject() { return UI.GetGameObject().transform.GetChild(3).gameObject; }
+                                    }
+                                }
+                            }
+
+                            public class PoseDisplaySelector
+                            {
+                                public static GameObject GetGameObject() { return MoveLearnSelector.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                public class PoseGhostFlipSlider
+                                {
+                                    public static GameObject GetGameObject() { return PoseDisplaySelector.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class One23
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Interactionslider
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Interactionslidercap
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Interactionslidersegment
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(3).gameObject; }
+                                    }
+
+                                    public class ONOFF
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(4).gameObject; }
+                                    }
+
+                                    public class StartPoint
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(5).gameObject; }
+                                    }
+
+                                    public class EndPoint
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(6).gameObject; }
+                                    }
+
+                                    public class Sliderhandle
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(7).gameObject; }
+
+                                        public class HandleParent
+                                        {
+                                            public static GameObject GetGameObject() { return Sliderhandle.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class AttentionPoint
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(0).gameObject; }
+                                            }
+
+                                            public class RightHandle
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(1).gameObject; }
+                                            }
+
+                                            public class LeftHandle
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(2).gameObject; }
+                                            }
+                                        }
+                                    }
+
+                                    public class Interactionslidersegment1
+                                    {
+                                        public static GameObject GetGameObject() { return PoseGhostFlipSlider.GetGameObject().transform.GetChild(8).gameObject; }
+                                    }
+                                }
+
+                                public class DucktapeModel
+                                {
+                                    public static GameObject GetGameObject() { return PoseDisplaySelector.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class IndustrialSetstraightHalfLengthDubblewith
+                                    {
+                                        public static GameObject GetGameObject() { return DucktapeModel.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class IndustrialSetLsectionHalfLength2
+                                    {
+                                        public static GameObject GetGameObject() { return DucktapeModel.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                        public class IndustrialSetSingleStud
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength2.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+
+                                    public class IndustrialSetLsectionHalfLength3
+                                    {
+                                        public static GameObject GetGameObject() { return DucktapeModel.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IndustrialSetSingleStud
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength3.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Text
+                                {
+                                    public static GameObject GetGameObject() { return PoseDisplaySelector.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                    public class RegularText
+                                    {
+                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class GoofyText
+                                    {
+                                        public static GameObject GetGameObject() { return Text.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Paper
+                                {
+                                    public static GameObject GetGameObject() { return PoseDisplaySelector.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                    public class Piceoftape001
+                                    {
+                                        public static GameObject GetGameObject() { return Paper.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class AutoConnectText
+                                    {
+                                        public static GameObject GetGameObject() { return Paper.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+
+                            public class PageSelector
+                            {
+                                public static GameObject GetGameObject() { return MoveLearnSelector.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                public class InteractionSlider1
+                                {
+                                    public static GameObject GetGameObject() { return PageSelector.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class One23
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class Interactionslider
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+
+                                    public class Interactionslidercap
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(2).gameObject; }
+                                    }
+
+                                    public class Interactionslidersegment
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(3).gameObject; }
+                                    }
+
+                                    public class ONOFF
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(4).gameObject; }
+                                    }
+
+                                    public class StartPoint
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(5).gameObject; }
+                                    }
+
+                                    public class EndPoint
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(6).gameObject; }
+                                    }
+
+                                    public class Sliderhandle
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(7).gameObject; }
+
+                                        public class HandleParent
+                                        {
+                                            public static GameObject GetGameObject() { return Sliderhandle.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                            public class AttentionPoint
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(0).gameObject; }
+                                            }
+
+                                            public class RightHandle
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(1).gameObject; }
+                                            }
+
+                                            public class LeftHandle
+                                            {
+                                                public static GameObject GetGameObject() { return HandleParent.GetGameObject().transform.GetChild(2).gameObject; }
+                                            }
+                                        }
+                                    }
+
+                                    public class Interactionslidersegment1
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(8).gameObject; }
+                                    }
+
+                                    public class Interactionslidersegment2
+                                    {
+                                        public static GameObject GetGameObject() { return InteractionSlider1.GetGameObject().transform.GetChild(9).gameObject; }
+                                    }
+                                }
+
+                                public class Paper
+                                {
+                                    public static GameObject GetGameObject() { return PageSelector.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class Piceoftape001
+                                    {
+                                        public static GameObject GetGameObject() { return Paper.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class AutoConnectText
+                                    {
+                                        public static GameObject GetGameObject() { return Paper.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+
+                                public class Lights
+                                {
+                                    public static GameObject GetGameObject() { return PageSelector.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                    public class Page02light
+                                    {
+                                        public static GameObject GetGameObject() { return Lights.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                        public class Light
+                                        {
+                                            public static GameObject GetGameObject() { return Page02light.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class Lightplug
+                                        {
+                                            public static GameObject GetGameObject() { return Page02light.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+
+                                    public class Page01light
+                                    {
+                                        public static GameObject GetGameObject() { return Lights.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                        public class Light
+                                        {
+                                            public static GameObject GetGameObject() { return Page01light.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class Lightplug
+                                        {
+                                            public static GameObject GetGameObject() { return Page01light.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+
+                                    public class Page03light
+                                    {
+                                        public static GameObject GetGameObject() { return Lights.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class Light
+                                        {
+                                            public static GameObject GetGameObject() { return Page03light.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class Lightplug
+                                        {
+                                            public static GameObject GetGameObject() { return Page03light.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class DucktapeModel
+                                {
+                                    public static GameObject GetGameObject() { return PageSelector.GetGameObject().transform.GetChild(3).gameObject; }
+
+                                    public class IndustrialSetstraightHalfLengthDubblewith
+                                    {
+                                        public static GameObject GetGameObject() { return DucktapeModel.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class IndustrialSetLsectionHalfLength2
+                                    {
+                                        public static GameObject GetGameObject() { return DucktapeModel.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                        public class IndustrialSetSingleStud
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength2.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class IndustrialSetSingleStud1
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength2.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+
+                                    public class IndustrialSetLsectionHalfLength3
+                                    {
+                                        public static GameObject GetGameObject() { return DucktapeModel.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IndustrialSetSingleStud
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength3.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class IndustrialSetSingleStud1
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength3.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+                                }
+                            }
+
+                            public class PoseGhostButtons
+                            {
+                                public static GameObject GetGameObject() { return MoveLearnSelector.GetGameObject().transform.GetChild(4).gameObject; }
+
+                                public class FollowButton
+                                {
+                                    public static GameObject GetGameObject() { return PoseGhostButtons.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                    public class Button
+                                    {
+                                        public static GameObject GetGameObject() { return FollowButton.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                        public class LeftHandle
+                                        {
+                                            public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class RightHandle
+                                        {
+                                            public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+
+                                        public class Spring
+                                        {
+                                            public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Holder
+                                {
+                                    public static GameObject GetGameObject() { return PoseGhostButtons.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                    public class IndustrialSetstraightHalfLengthDubblewith1
+                                    {
+                                        public static GameObject GetGameObject() { return Holder.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class IndustrialSetLsectionHalfLength4
+                                    {
+                                        public static GameObject GetGameObject() { return Holder.GetGameObject().transform.GetChild(1).gameObject; }
+
+                                        public class IndustrialSetSingleStud
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength4.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class IndustrialSetSingleStud1
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength4.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+
+                                    public class IndustrialSetLsectionHalfLength5
+                                    {
+                                        public static GameObject GetGameObject() { return Holder.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                        public class IndustrialSetSingleStud
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength5.GetGameObject().transform.GetChild(0).gameObject; }
+                                        }
+
+                                        public class IndustrialSetSingleStud1
+                                        {
+                                            public static GameObject GetGameObject() { return IndustrialSetLsectionHalfLength5.GetGameObject().transform.GetChild(1).gameObject; }
+                                        }
+                                    }
+                                }
+
+                                public class Paper
+                                {
+                                    public static GameObject GetGameObject() { return PoseGhostButtons.GetGameObject().transform.GetChild(2).gameObject; }
+
+                                    public class Piceoftape001
+                                    {
+                                        public static GameObject GetGameObject() { return Paper.GetGameObject().transform.GetChild(0).gameObject; }
+                                    }
+
+                                    public class AutoConnectText
+                                    {
+                                        public static GameObject GetGameObject() { return Paper.GetGameObject().transform.GetChild(1).gameObject; }
+                                    }
+                                }
+                            }
+                        }
+
+                        public class PoseGhostArea
+                        {
+                            public static GameObject GetGameObject() { return TutorialPoseGhostVariant.GetGameObject().transform.GetChild(3).gameObject; }
+
+                            public class ForbiddenArea
+                            {
+                                public static GameObject GetGameObject() { return PoseGhostArea.GetGameObject().transform.GetChild(0).gameObject; }
+                            }
+                        }
+                    }
+
+                    public class ReplayTutorialSlabschool
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(12).gameObject; }
+
+                        public class Text
+                        {
+                            public static GameObject GetGameObject() { return ReplayTutorialSlabschool.GetGameObject().transform.GetChild(0).gameObject; }
+                        }
+
+                        public class InteractionButton
+                        {
+                            public static GameObject GetGameObject() { return ReplayTutorialSlabschool.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class Button
+                            {
+                                public static GameObject GetGameObject() { return InteractionButton.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class LeftHandle
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class RightHandle
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Spring
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                }
+                            }
+                        }
+                    }
+
+                    public class ReplayTutorialSlabYard
+                    {
+                        public static GameObject GetGameObject() { return OnboardingTutorial.GetGameObject().transform.GetChild(13).gameObject; }
+
+                        public class Text
+                        {
+                            public static GameObject GetGameObject() { return ReplayTutorialSlabYard.GetGameObject().transform.GetChild(0).gameObject; }
+                        }
+
+                        public class InteractionButton
+                        {
+                            public static GameObject GetGameObject() { return ReplayTutorialSlabYard.GetGameObject().transform.GetChild(1).gameObject; }
+
+                            public class Button
+                            {
+                                public static GameObject GetGameObject() { return InteractionButton.GetGameObject().transform.GetChild(0).gameObject; }
+
+                                public class LeftHandle
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(0).gameObject; }
+                                }
+
+                                public class RightHandle
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(1).gameObject; }
+                                }
+
+                                public class Spring
+                                {
+                                    public static GameObject GetGameObject() { return Button.GetGameObject().transform.GetChild(2).gameObject; }
+                                }
+                            }
                         }
                     }
                 }
@@ -50775,5 +55401,6 @@ namespace RumbleModdingAPI.RMAPI
                 }
             }
         }
+
     }
 }

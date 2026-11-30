@@ -116,8 +116,9 @@ namespace RumbleModdingAPI.RMAPI
             }
             if (newButtonGameObject == null)
             {
-                newButtonGameObject = GameObject.Instantiate(RMAPI.GameObjects.Gym.TUTORIAL.Statictutorials.RUMBLEStarterGuide.NextPageButton.InteractionButton.GetGameObject());
+                newButtonGameObject = GameObject.Instantiate(RMAPI.GameObjects.Gym.TUTORIAL.OnboardingTutorial.ReplayTutorialSlabYard.InteractionButton.GetGameObject());
                 newButtonGameObject.name = "newButton";
+                newButtonGameObject.transform.localScale = Vector3.one;
                 newButtonGameObject.SetActive(false);
                 newButtonGameObject.transform.parent = RumbleModdingAPI.parentAPIItems.transform;
             }

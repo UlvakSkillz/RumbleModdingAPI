@@ -55,13 +55,11 @@ C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\AsmResolver.DotNet.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\AsmResolver.PE.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\AsmResolver.dll
-C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Il2CppInterop.Generator.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Microsoft.Diagnostics.Runtime.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Mono.Cecil.Mdb.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Mono.Cecil.Pdb.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Mono.Cecil.Rocks.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\AsmResolver.PE.File.dll
-C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Il2CppInterop.HarmonySupport.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.InputModule.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.TextCoreFontEngineModule.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.TextRenderingModule.dll
@@ -69,7 +67,6 @@ C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Il2CppSystem.Xml.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Il2CppSystem.Configuration.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.RenderPipeline.Universal.ShaderLibrary.dll
-C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.Mathematics.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.TextCoreTextEngineModule.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.UIElementsModule.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.SubsystemsModule.dll
@@ -77,9 +74,7 @@ C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Il2CppRUMBLE.Platform.Info.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.XR.Management.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\WebSocketDotNet.dll
-C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\MonoMod.Backports.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.JSONSerializeModule.dll
-C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\MonoMod.ILHelpers.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\MelonLoader.xml
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\obj\Debug\net6.0\RumbleModdingAPI.csproj.AssemblyReference.cache
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\obj\Debug\net6.0\RumbleModdingAPI.GeneratedMSBuildEditorConfig.editorconfig
@@ -209,7 +204,6 @@ C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.HierarchyCoreModule.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.InputForUIModule.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.TerrainModule.dll
-C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.Burst.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\AssetRipper.Primitives.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\MelonLoader.pdb
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.Profiling.Core.dll
@@ -224,3 +218,11 @@ C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.XR.CompositionLayers.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.VideoModule.dll
 C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.XR.CoreUtils.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\TerraFX.Interop.Windows.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.MathematicsModule.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.ScriptingModule.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.Scripting.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.PhysicsCore2DModule.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Unity.RenderPipelines.Core.Runtime.Shared.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\Il2CppSystem.Runtime.CompilerServices.Unsafe.dll
+C:\Users\austi\source\repos\RumbleModdingAPInew\RumbleModdingAPI\bin\Debug\net6.0\UnityEngine.BurstModule.dll
