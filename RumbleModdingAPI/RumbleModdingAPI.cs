@@ -95,18 +95,18 @@ namespace RumbleModdingAPI
         {
             instance = this;
             CrashReportHandler.enableCaptureExceptions = false;
-            rightTrigger.AddBinding("<XRController>{RightHand}/trigger");
-            rightPrimary.AddBinding("<XRController>{RightHand}/primaryButton");
-            rightSecondary.AddBinding("<XRController>{RightHand}/secondaryButton");
-            rightGrip.AddBinding("<XRController>{RightHand}/Grip");
+            rightTrigger.AddBinding("<XRController>{RightHand}/{Trigger}");
+            rightPrimary.AddBinding("<XRController>{RightHand}/{PrimaryButton}");
+            rightSecondary.AddBinding("<XRController>{RightHand}/{SecondaryButton}");
+            rightGrip.AddBinding("<XRController>{RightHand}/{Grip}");
             rightJoystick.AddBinding("<XRController>{RightHand}/primary2DAxis");
-            rightJoystickClick.AddBinding("<XRController>{RightHand}/joystickClicked");
-            leftTrigger.AddBinding("<XRController>{LeftHand}/trigger");
-            leftPrimary.AddBinding("<XRController>{LeftHand}/primaryButton");
-            leftSecondary.AddBinding("<XRController>{LeftHand}/secondaryButton");
-            leftGrip.AddBinding("<XRController>{LeftHand}/Grip");
+            rightJoystickClick.AddBinding("<XRController>{RightHand}/{Primary2DAxisClick}");
+            leftTrigger.AddBinding("<XRController>{LeftHand}/{Trigger}");
+            leftPrimary.AddBinding("<XRController>{LeftHand}/{PrimaryButton}");
+            leftSecondary.AddBinding("<XRController>{LeftHand}/{SecondaryButton}");
+            leftGrip.AddBinding("<XRController>{LeftHand}/{Grip}");
             leftJoystick.AddBinding("<XRController>{LeftHand}/primary2DAxis");
-            leftJoystickClick.AddBinding("<XRController>{LeftHand}/joystickClicked");
+            leftJoystickClick.AddBinding("<XRController>{LeftHand}/{Primary2DAxisClick}");
             map.Enable();
             CreateMyModString();
 
